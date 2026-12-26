@@ -112,9 +112,16 @@
     "assetbundleName": "jacket_s_015",
     "title": "drop pop candy",
     "cover": "./assets/covers/jacket_s_015.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "小豆沢こはね",
+      "白石杏",
+      "鏡音リン",
+      "巡音ルカ"
+    ],
+    "unit": "Vivid BAD SQUAD",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "アスノヨゾラ哨戒班": {
     "assetbundleName": "jacket_s_018",
@@ -128,9 +135,13 @@
     "assetbundleName": "jacket_s_019",
     "title": "シャルル",
     "cover": "./assets/covers/jacket_s_019.webp",
-    "singers": ["25時、ナイトコードで。"],
+    "singers": [
+      "25時、ナイトコードで。"
+    ],
     "unit": "25時、ナイトコードで。",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "脱法ロック": {
     "assetbundleName": "jacket_s_021",
@@ -689,7 +700,8 @@
     "unit": "ワンダーランズ×ショウタイム",
     "defaultTags": [
       "`22交響",
-      "セカライ4th"
+      "セカライ4th",
+      "AWAKE"
     ]
   },
   "Color of Drops": {
@@ -880,9 +892,14 @@
     "assetbundleName": "jacket_s_104",
     "title": "サンドリヨン 10th Anniversary",
     "cover": "./assets/covers/jacket_s_104.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "初音ミク",
+      "KAITO"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "ワンスアポンアドリーム": {
     "assetbundleName": "jacket_s_105",
@@ -911,9 +928,14 @@
     "assetbundleName": "jacket_s_107",
     "title": "ミルククラウン・オン・ソーネチカ",
     "cover": "./assets/covers/jacket_s_107.webp",
-    "singers": ["MORE MORE JUMP!", "初音ミク"],
+    "singers": [
+      "MORE MORE JUMP!",
+      "初音ミク"
+    ],
     "unit": "MORE MORE JUMP!",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "愛されなくても君がいる": {
     "assetbundleName": "jacket_s_108",
@@ -974,7 +996,8 @@
       "JUMPIN！",
       "4th感謝祭",
       "コネライ4th",
-      "ファンミ"
+      "ファンミ",
+      "セカライ6th"
     ]
   },
   "ローリンガール": {
@@ -1033,7 +1056,9 @@
     "cover": "./assets/covers/jacket_s_118.webp",
     "singers": [],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "ワールズエンド・ダンスホール": {
     "assetbundleName": "jacket_s_119",
@@ -1101,9 +1126,13 @@
     "assetbundleName": "jacket_s_124",
     "title": "みくみくにしてあげる♪【してやんよ】",
     "cover": "./assets/covers/jacket_s_124.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "初音ミク"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "ボッカデラベリタ": {
     "assetbundleName": "jacket_s_125",
@@ -1154,16 +1183,21 @@
       "コネライ2nd",
       "2nd感謝祭",
       "セカライ2nd",
-      "セカライ3rd"
+      "セカライ3rd",
+      "セカライ6th"
     ]
   },
   "Brand New Day": {
     "assetbundleName": "jacket_s_128",
     "title": "Brand New Day",
     "cover": "./assets/covers/jacket_s_128.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "初音ミク"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "ビターチョコデコレーション": {
     "assetbundleName": "jacket_s_129",
@@ -1350,7 +1384,8 @@
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
       "`23交響",
-      "コネライ4th"
+      "コネライ4th",
+      "FEEL"
     ]
   },
   "トラフィック・ジャム": {
@@ -1392,7 +1427,8 @@
     ],
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
-      "セカライ1st"
+      "セカライ1st",
+      "Hoppin'"
     ]
   },
   "リモコン": {
@@ -1562,7 +1598,8 @@
       "3rd感謝祭",
       "セカライ3rd",
       "セカライ4th",
-      "ファンミ"
+      "ファンミ",
+      "AWAKE"
     ]
   },
   "magic number": {
@@ -1601,9 +1638,13 @@
     "assetbundleName": "jacket_s_165",
     "title": "そうだった！！",
     "cover": "./assets/covers/jacket_s_165.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "初音ミク"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "Glory Steady Go!": {
     "assetbundleName": "jacket_s_166",
@@ -1636,7 +1677,8 @@
     "unit": "Vivid BAD SQUAD",
     "defaultTags": [
       "2nd感謝祭",
-      "`26交響"
+      "`26交響",
+      "AWAKE"
     ]
   },
   "ダーリンダンス": {
@@ -1664,7 +1706,8 @@
     ],
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
-      "`25交響"
+      "`25交響",
+      "FEEL"
     ]
   },
   "ヴィラン": {
@@ -1742,7 +1785,9 @@
     "cover": "./assets/covers/jacket_s_175.webp",
     "singers": [],
     "unit": "",
-    "defaultTags": []
+    "defaultTags": [
+      "AWAKE"
+    ]
   },
   "マシンガンポエムドール": {
     "assetbundleName": "jacket_s_176",
@@ -1756,9 +1801,13 @@
     "assetbundleName": "jacket_s_177",
     "title": "右肩の蝶",
     "cover": "./assets/covers/jacket_s_177.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "鏡音レン"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "AWAKE"
+    ]
   },
   "にっこり^^調査隊のテーマ": {
     "assetbundleName": "jacket_s_178",
@@ -1826,7 +1875,9 @@
       "2nd感謝祭",
       "コネライ3rd",
       "レオビビ",
-      "セカライ4th"
+      "セカライ4th",
+      "Hoppin'",
+      "セカライ6th"
     ]
   },
   "フィクサー": {
@@ -1839,7 +1890,8 @@
     ],
     "unit": "ワンダーランズ×ショウタイム",
     "defaultTags": [
-      "セカライ3rd"
+      "セカライ3rd",
+      "AWAKE"
     ]
   },
   "Hello,world!": {
@@ -1950,7 +2002,8 @@
       "3rd感謝祭",
       "コネライ3rd",
       "プロ×あん",
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "妄想感傷代償連盟": {
@@ -2101,7 +2154,9 @@
       "2nd感謝祭",
       "SPARKLE",
       "セカライ4th",
-      "ファンミ"
+      "ファンミ",
+      "AWAKE",
+      "セカライ6th"
     ]
   },
   "僕らまだアンダーグラウンド": {
@@ -2113,7 +2168,9 @@
       "KAITO"
     ],
     "unit": "Leo/need",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "メタモリボン": {
     "assetbundleName": "jacket_s_209",
@@ -2339,9 +2396,13 @@
     "assetbundleName": "jacket_s_229",
     "title": "脳漿炸裂ガール",
     "cover": "./assets/covers/jacket_s_229.webp",
-    "singers": ["初音ミク"],
+    "singers": [
+      "初音ミク"
+    ],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "サラマンダー": {
     "assetbundleName": "jacket_s_230",
@@ -2501,9 +2562,14 @@
     "assetbundleName": "jacket_s_242",
     "title": "トリノコシティ",
     "cover": "./assets/covers/jacket_s_242.webp",
-    "singers": ["MORE MORE JUMP!", "初音ミク"],
+    "singers": [
+      "MORE MORE JUMP!",
+      "初音ミク"
+    ],
     "unit": "MORE MORE JUMP!",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "Calc.": {
     "assetbundleName": "jacket_s_243",
@@ -2581,7 +2647,8 @@
       "4th感謝祭",
       "セカライ4th",
       "プロ×あん",
-      "ファンミ"
+      "ファンミ",
+      "セカライ6th"
     ]
   },
   "ぼくらの16bit戦争": {
@@ -2618,7 +2685,8 @@
     ],
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
-      "`23交響"
+      "`23交響",
+      "Hoppin'"
     ]
   },
   "DAYBREAK FRONTLINE": {
@@ -2693,9 +2761,14 @@
     "assetbundleName": "jacket_s_258",
     "title": "深海少女",
     "cover": "./assets/covers/jacket_s_258.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "MORE MORE JUMP!",
+      "初音ミク"
+    ],
+    "unit": "MORE MORE JUMP!",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "the WALL": {
     "assetbundleName": "jacket_s_259",
@@ -2708,7 +2781,9 @@
     "unit": "Leo/need",
     "defaultTags": [
       "コネライ3rd",
-      "セカライ3rd"
+      "セカライ3rd",
+      "FEEL",
+      "セカライ6th"
     ]
   },
   "ラブカ？": {
@@ -2757,7 +2832,8 @@
       "4th感謝祭",
       "コネライ4th",
       "セカライ4th",
-      "`25交響"
+      "`25交響",
+      "Hoppin'"
     ]
   },
   "Change me": {
@@ -2790,7 +2866,8 @@
       "コネライ3rd",
       "セカライ3rd",
       "`24交響",
-      "セカライ4th"
+      "セカライ4th",
+      "セカライ6th"
     ]
   },
   "ノンブレス・オブリージュ": {
@@ -2892,7 +2969,8 @@
     "defaultTags": [
       "セカライ2nd",
       "3rd感謝祭",
-      "セカライ4th"
+      "セカライ4th",
+      "AWAKE"
     ]
   },
   "Bad ∞ End ∞ Night": {
@@ -2939,7 +3017,8 @@
     ],
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
-      "3rd感謝祭"
+      "3rd感謝祭",
+      "AWAKE"
     ]
   },
   "星空オーケストラ": {
@@ -2990,7 +3069,8 @@
     ],
     "unit": "Leo/need",
     "defaultTags": [
-      "セカライ3rd"
+      "セカライ3rd",
+      "FEEL"
     ]
   },
   "私は、私達は": {
@@ -3026,7 +3106,8 @@
     "unit": "Leo/need",
     "defaultTags": [
       "SPARKLE",
-      "5th感謝祭"
+      "5th感謝祭",
+      "AWAKE"
     ]
   },
   "どんな結末がお望みだい？": {
@@ -3050,7 +3131,8 @@
     "unit": "Vivid BAD SQUAD",
     "defaultTags": [
       "`23交響",
-      "セカライ3rd"
+      "セカライ3rd",
+      "AWAKE"
     ]
   },
   "いちにのさんで": {
@@ -3100,9 +3182,14 @@
     "assetbundleName": "jacket_s_296",
     "title": "カンタレラ",
     "cover": "./assets/covers/jacket_s_296.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "初音ミク",
+      "KAITO"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "p.h.": {
     "assetbundleName": "jacket_s_297",
@@ -3186,7 +3273,8 @@
     "defaultTags": [
       "`23交響",
       "3rd感謝祭",
-      "コネライ4th"
+      "コネライ4th",
+      "セカライ6th"
     ]
   },
   "ストロボラスト": {
@@ -3201,9 +3289,14 @@
     "assetbundleName": "jacket_s_306",
     "title": "1925",
     "cover": "./assets/covers/jacket_s_306.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "初音ミク"
+    ],
+    "unit": "ワンダーランズ×ショウタイム",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "おこちゃま戦争": {
     "assetbundleName": "jacket_s_307",
@@ -3248,7 +3341,8 @@
     "defaultTags": [
       "`23交響",
       "コネライ3rd",
-      "4th感謝祭"
+      "4th感謝祭",
+      "FEEL"
     ]
   },
   "夜明けと蛍": {
@@ -3287,9 +3381,13 @@
     "assetbundleName": "jacket_s_315",
     "title": "What`s up? Pop!",
     "cover": "./assets/covers/jacket_s_315.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "初音ミク"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "セカライ6th"
+    ]
   },
   "ひつじがいっぴき": {
     "assetbundleName": "jacket_s_316",
@@ -3431,9 +3529,13 @@
     "assetbundleName": "jacket_s_329",
     "title": "ヤミナベ!!!!",
     "cover": "./assets/covers/jacket_s_329.webp",
-    "singers": ["初音ミク"],
+    "singers": [
+      "初音ミク"
+    ],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "インタビュア": {
     "assetbundleName": "jacket_s_330",
@@ -3447,9 +3549,13 @@
     "assetbundleName": "jacket_s_331",
     "title": "39",
     "cover": "./assets/covers/jacket_s_331.webp",
-    "singers": ["初音ミク"],
+    "singers": [
+      "初音ミク"
+    ],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "エピローグに君はいない": {
     "assetbundleName": "jacket_s_332",
@@ -3507,7 +3613,8 @@
     "defaultTags": [
       "セカライ4th",
       "セカライ5th",
-      "`26交響inst"
+      "`26交響inst",
+      "Hoppin'"
     ]
   },
   "METEOR": {
@@ -3692,7 +3799,8 @@
       "コネライ4th",
       "セカライ4th",
       "セカライ5th",
-      "ファンミ"
+      "ファンミ",
+      "Hoppin'"
     ]
   },
   "セツナトリップ": {
@@ -3755,7 +3863,8 @@
     ],
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
-      "`25交響"
+      "`25交響",
+      "FEEL"
     ]
   },
   "名も無き革命": {
@@ -3777,7 +3886,8 @@
     "unit": "ワンダーランズ×ショウタイム",
     "defaultTags": [
       "3rd感謝祭",
-      "プロ×あん"
+      "プロ×あん",
+      "Hoppin'"
     ]
   },
   "きゅうくらりん": {
@@ -3923,7 +4033,8 @@
     "defaultTags": [
       "3rd感謝祭",
       "コネライ3rd",
-      "`25交響"
+      "`25交響",
+      "AWAKE"
     ]
   },
   "チームメイト": {
@@ -4007,9 +4118,13 @@
     "assetbundleName": "jacket_s_381",
     "title": "新人類",
     "cover": "./assets/covers/jacket_s_381.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "鏡音リン"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "心拍ペアリング": {
     "assetbundleName": "jacket_s_382",
@@ -4163,7 +4278,8 @@
       "コネライ4th",
       "プロ×あん",
       "セカライ5th",
-      "`26交響"
+      "`26交響",
+      "Hoppin'"
     ]
   },
   "Beyond the way": {
@@ -4281,9 +4397,13 @@
     "assetbundleName": "jacket_s_408",
     "title": "CIRCUS PANIC!!!",
     "cover": "./assets/covers/jacket_s_408.webp",
-    "singers": ["初音ミク"],
+    "singers": [
+      "初音ミク"
+    ],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "25時の情熱": {
     "assetbundleName": "jacket_s_409",
@@ -4295,7 +4415,8 @@
     ],
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
-      "`24交響"
+      "`24交響",
+      "セカライ6th"
     ]
   },
   "マーシャル・マキシマイザー": {
@@ -4310,7 +4431,8 @@
     "defaultTags": [
       "`24交響",
       "4th感謝祭",
-      "プロ×あん"
+      "プロ×あん",
+      "Hoppin'"
     ]
   },
   "世界を照らすテトラッド": {
@@ -4458,9 +4580,9 @@
     "unit": "",
     "defaultTags": []
   },
-  "On\u0026On": {
+  "On&On": {
     "assetbundleName": "jacket_s_426",
-    "title": "On\u0026On",
+    "title": "On&On",
     "cover": "./assets/covers/jacket_s_426.webp",
     "singers": [],
     "unit": "",
@@ -4581,9 +4703,13 @@
     "assetbundleName": "jacket_s_439",
     "title": "一千光年",
     "cover": "./assets/covers/jacket_s_439.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "VIRTUAL SINGER"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "セカライ6th"
+    ]
   },
   "ショウタイム×オーディエンス": {
     "assetbundleName": "jacket_s_440",
@@ -4679,9 +4805,14 @@
     "assetbundleName": "jacket_s_450",
     "title": "オペラ！スペースオペラ！",
     "cover": "./assets/covers/jacket_s_450.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "鏡音レン"
+    ],
+    "unit": "ワンダーランズ×ショウタイム",
+    "defaultTags": [
+      "セカライ6th"
+    ]
   },
   "熱異常": {
     "assetbundleName": "jacket_s_451",
@@ -4709,7 +4840,8 @@
       "コネライ4th",
       "`25交響",
       "5th感謝祭",
-      "セカライ5th"
+      "セカライ5th",
+      "セカライ6th"
     ]
   },
   "えれくとりっく・えんじぇぅ": {
@@ -4747,7 +4879,8 @@
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
       "コネライ4th",
-      "6th感謝祭"
+      "6th感謝祭",
+      "AWAKE"
     ]
   },
   "抜錨": {
@@ -4820,9 +4953,13 @@
     "assetbundleName": "jacket_s_466",
     "title": "ガーネットの涙",
     "cover": "./assets/covers/jacket_s_466.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "KAITO"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "あいのうた": {
     "assetbundleName": "jacket_s_467",
@@ -4911,7 +5048,8 @@
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
       "5th感謝祭",
-      "セカライ5th"
+      "セカライ5th",
+      "セカライ6th"
     ]
   },
   "ちがう!!!": {
@@ -4965,7 +5103,9 @@
     "unit": "Vivid BAD SQUAD",
     "defaultTags": [
       "5th感謝祭",
-      "ファンミ"
+      "ファンミ",
+      "AWAKE",
+      "セカライ6th"
     ]
   },
   "おちゃめ機能": {
@@ -5009,9 +5149,14 @@
     "assetbundleName": "jacket_s_484",
     "title": "Henceforth",
     "cover": "./assets/covers/jacket_s_484.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "Leo/need",
+      "初音ミク"
+    ],
+    "unit": "Leo/need",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "だんだん早くなる": {
     "assetbundleName": "jacket_s_485",
@@ -5070,17 +5215,27 @@
     "assetbundleName": "jacket_s_490",
     "title": "ルーマー",
     "cover": "./assets/covers/jacket_s_490.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "Vivid BAD SQUAD",
+      "KAITO"
+    ],
+    "unit": "Vivid BAD SQUAD",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "キャットラビング": {
     "assetbundleName": "jacket_s_491",
     "title": "キャットラビング",
     "cover": "./assets/covers/jacket_s_491.webp",
-    "singers": ["25時、ナイトコードで。", "巡音ルカ"],
+    "singers": [
+      "25時、ナイトコードで。",
+      "巡音ルカ"
+    ],
     "unit": "25時、ナイトコードで。",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "私は雨": {
     "assetbundleName": "jacket_s_492",
@@ -5093,7 +5248,8 @@
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
       "コネライ4th",
-      "5th感謝祭"
+      "5th感謝祭",
+      "AWAKE"
     ]
   },
   "きょうもハレバレ": {
@@ -5106,7 +5262,8 @@
     ],
     "unit": "ワンダーランズ×ショウタイム",
     "defaultTags": [
-      "4th感謝祭"
+      "4th感謝祭",
+      "Hoppin'"
     ]
   },
   "ポッピンキャンディ☆フィーバー！": {
@@ -5119,7 +5276,8 @@
     ],
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
-      "セカライ4th"
+      "セカライ4th",
+      "Hoppin'"
     ]
   },
   "スーパーヒーロー": {
@@ -5164,7 +5322,8 @@
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
       "`25交響",
-      "5th感謝祭"
+      "5th感謝祭",
+      "セカライ6th"
     ]
   },
   "混沌ブギ": {
@@ -5263,7 +5422,8 @@
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
       "4th感謝祭",
-      "ニゴバチャ"
+      "ニゴバチャ",
+      "セカライ6th"
     ]
   },
   "ヘイヴン": {
@@ -5277,7 +5437,8 @@
     "unit": "Vivid BAD SQUAD",
     "defaultTags": [
       "`25交響",
-      "5th感謝祭"
+      "5th感謝祭",
+      "セカライ6th"
     ]
   },
   "ライアーダンサー": {
@@ -5305,9 +5466,14 @@
     "assetbundleName": "jacket_s_511",
     "title": "如月アテンション",
     "cover": "./assets/covers/jacket_s_511.webp",
-    "singers": ["MORE MORE JUMP!", "巡音ルカ"],
+    "singers": [
+      "MORE MORE JUMP!",
+      "巡音ルカ"
+    ],
     "unit": "MORE MORE JUMP!",
-    "defaultTags": ["`26交響"]
+    "defaultTags": [
+      "`26交響"
+    ]
   },
   "合成するミライ": {
     "assetbundleName": "jacket_s_512",
@@ -5337,9 +5503,13 @@
     "assetbundleName": "jacket_s_516",
     "title": "あちこちデートさん",
     "cover": "./assets/covers/jacket_s_516.webp",
-    "singers": ["めろう"],
+    "singers": [
+      "めろう"
+    ],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "メリーゴーラウンド": {
     "assetbundleName": "jacket_s_517",
@@ -5361,9 +5531,13 @@
     "assetbundleName": "jacket_s_519",
     "title": "夏夜ノ唄",
     "cover": "./assets/covers/jacket_s_519.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "鏡音レン"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "AWAKE"
+    ]
   },
   "透明エレジー": {
     "assetbundleName": "jacket_s_520",
@@ -5388,7 +5562,8 @@
     ],
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
-      "セカライ5th"
+      "セカライ5th",
+      "Hoppin'"
     ]
   },
   "WAVE": {
@@ -5473,7 +5648,9 @@
     "cover": "./assets/covers/jacket_s_531.webp",
     "singers": [],
     "unit": "",
-    "defaultTags": []
+    "defaultTags": [
+      "セカライ6th"
+    ]
   },
   "レイヤーノート": {
     "assetbundleName": "jacket_s_532",
@@ -5623,7 +5800,8 @@
     "defaultTags": [
       "セカライ5th",
       "6th感謝祭",
-      "`26交響"
+      "`26交響",
+      "Hoppin'"
     ]
   },
   "終焉逃避行": {
@@ -5644,7 +5822,8 @@
     ],
     "unit": "ワンダーランズ×ショウタイム",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "FEEL"
     ]
   },
   "化けの花": {
@@ -5718,9 +5897,14 @@
     "assetbundleName": "jacket_s_556",
     "title": "サイハテ",
     "cover": "./assets/covers/jacket_s_556.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "25時、ナイトコードで。",
+      "初音ミク"
+    ],
+    "unit": "25時、ナイトコードで。",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "花溺れ": {
     "assetbundleName": "jacket_s_557",
@@ -5742,9 +5926,14 @@
     "assetbundleName": "jacket_s_559",
     "title": "おどりゃんせ",
     "cover": "./assets/covers/jacket_s_559.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "Leo/need",
+      "KAITO"
+    ],
+    "unit": "Leo/need",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "アイリッド": {
     "assetbundleName": "jacket_s_560",
@@ -5832,16 +6021,22 @@
     ],
     "unit": "Leo/need",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "偽物人間40号": {
     "assetbundleName": "jacket_s_571",
     "title": "偽物人間40号",
     "cover": "./assets/covers/jacket_s_571.webp",
-    "singers": ["Vivid BAD SQUAD", "MEIKO"],
+    "singers": [
+      "Vivid BAD SQUAD",
+      "MEIKO"
+    ],
     "unit": "Vivid BAD SQUAD",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "飾って": {
     "assetbundleName": "jacket_s_572",
@@ -5931,11 +6126,19 @@
     "assetbundleName": "jacket_s_579",
     "title": "Worlders",
     "cover": "./assets/covers/jacket_s_579.webp",
-    "singers": ["星乃一歌", "花里みのり", "小豆沢こはね", "天馬司", "宵崎奏", "初音ミク"],
+    "singers": [
+      "星乃一歌",
+      "花里みのり",
+      "小豆沢こはね",
+      "天馬司",
+      "宵崎奏",
+      "初音ミク"
+    ],
     "unit": "Rainbow",
     "defaultTags": [
       "5th感謝祭",
-      "`26交響"
+      "`26交響",
+      "FEEL"
     ]
   },
   "三日月ステップ": {
@@ -6040,9 +6243,13 @@
     "assetbundleName": "jacket_s_590",
     "title": "マンハッタン",
     "cover": "./assets/covers/jacket_s_590.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "MEIKO"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "AWAKE"
+    ]
   },
   "吉原ラメント 再来盤": {
     "assetbundleName": "jacket_s_591",
@@ -6095,24 +6302,35 @@
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
       "5th感謝祭",
-      "セカライ5th"
+      "セカライ5th",
+      "セカライ6th"
     ]
   },
   "その絵の名前は": {
     "assetbundleName": "jacket_s_597",
     "title": "その絵の名前は",
     "cover": "./assets/covers/jacket_s_597.webp",
-    "singers": ["25時、ナイトコードで。", "初音ミク"],
+    "singers": [
+      "25時、ナイトコードで。",
+      "初音ミク"
+    ],
     "unit": "25時、ナイトコードで。",
-    "defaultTags": ["`26交響"]
+    "defaultTags": [
+      "`26交響"
+    ]
   },
   "征け": {
     "assetbundleName": "jacket_s_600",
     "title": "征け",
     "cover": "./assets/covers/jacket_s_600.webp",
-    "singers": ["ワンダーランズ×ショウタイム", "鏡音リン"],
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "鏡音リン"
+    ],
     "unit": "ワンダーランズ×ショウタイム",
-    "defaultTags": ["`26交響"]
+    "defaultTags": [
+      "`26交響"
+    ]
   },
   "ルマ": {
     "assetbundleName": "jacket_s_601",
@@ -6124,7 +6342,8 @@
     ],
     "unit": "MORE MORE JUMP!",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "AWAKE"
     ]
   },
   "ドレミファロンド": {
@@ -6161,9 +6380,14 @@
     "assetbundleName": "jacket_s_606",
     "title": "スーサイドパレヱド",
     "cover": "./assets/covers/jacket_s_606.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "25時、ナイトコードで。",
+      "KAITO"
+    ],
+    "unit": "25時、ナイトコードで。",
+    "defaultTags": [
+      "AWAKE"
+    ]
   },
   "回る空うさぎ": {
     "assetbundleName": "jacket_s_607",
@@ -6266,9 +6490,13 @@
     "assetbundleName": "jacket_s_628",
     "title": "モニタリング",
     "cover": "./assets/covers/jacket_s_628.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "初音ミク"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "セカライ6th"
+    ]
   },
   "8.32": {
     "assetbundleName": "jacket_s_629",
@@ -6379,9 +6607,14 @@
     "assetbundleName": "jacket_s_646",
     "title": "透明なパレット",
     "cover": "./assets/covers/jacket_s_646.webp",
-    "singers": ["Leo/need", "鏡音リン"],
+    "singers": [
+      "Leo/need",
+      "鏡音リン"
+    ],
     "unit": "Leo/need",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "SAN値直葬": {
     "assetbundleName": "jacket_s_647",
@@ -6474,17 +6707,27 @@
     "assetbundleName": "jacket_s_659",
     "title": "あなたの空が泣くのなら",
     "cover": "./assets/covers/jacket_s_659.webp",
-    "singers": ["MORE MORE JUMP!", "MEIKO"],
+    "singers": [
+      "MORE MORE JUMP!",
+      "MEIKO"
+    ],
     "unit": "MORE MORE JUMP!",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst",
+      "FEEL"
+    ]
   },
   "ヴィーナス": {
     "assetbundleName": "jacket_s_663",
     "title": "ヴィーナス",
     "cover": "./assets/covers/jacket_s_663.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "巡音ルカ"
+    ],
+    "unit": "VIRTUAL SINGER",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "人マニア": {
     "assetbundleName": "jacket_s_664",
@@ -6519,9 +6762,13 @@
     "assetbundleName": "jacket_s_667",
     "title": "㋰責任集合体",
     "cover": "./assets/covers/jacket_s_667.webp",
-    "singers": ["巡音ルカ"],
+    "singers": [
+      "巡音ルカ"
+    ],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["PP!!!!!"]
+    "defaultTags": [
+      "PP!!!!!"
+    ]
   },
   "ネクラチューンサーカス": {
     "assetbundleName": "jacket_s_668",
@@ -6716,16 +6963,23 @@
     ],
     "unit": "Vivid BAD SQUAD",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "AWAKE"
     ]
   },
   "Polar Star": {
     "assetbundleName": "jacket_s_610",
     "title": "Polar Star",
     "cover": "./assets/covers/jacket_s_610.webp",
-    "singers": ["MORE MORE JUMP!", "鏡音レン"],
+    "singers": [
+      "MORE MORE JUMP!",
+      "鏡音レン"
+    ],
     "unit": "MORE MORE JUMP!",
-    "defaultTags": ["`26交響"]
+    "defaultTags": [
+      "`26交響",
+      "セカライ6th"
+    ]
   },
   "好き！雪！本気マジック": {
     "assetbundleName": "jacket_s_611",
@@ -6801,7 +7055,8 @@
     ],
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "FEEL"
     ]
   },
   "天才ロック": {
@@ -6830,16 +7085,22 @@
     ],
     "unit": "Leo/need",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "About me": {
     "assetbundleName": "jacket_s_643",
     "title": "About me",
     "cover": "./assets/covers/jacket_s_643.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "Vivid BAD SQUAD",
+      "初音ミク"
+    ],
+    "unit": "Vivid BAD SQUAD",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "上弦の月": {
     "assetbundleName": "jacket_s_658",
@@ -6853,9 +7114,14 @@
     "assetbundleName": "jacket_s_660",
     "title": "とびだせ！わんだぴょい",
     "cover": "./assets/covers/jacket_s_660.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "鏡音リン"
+    ],
+    "unit": "ワンダーランズ×ショウタイム",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "卑怯戦隊うろたんだー": {
     "assetbundleName": "jacket_s_661",
@@ -6883,7 +7149,8 @@
     ],
     "unit": "Vivid BAD SQUAD",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "Who?": {
@@ -6914,9 +7181,14 @@
     "assetbundleName": "jacket_s_683",
     "title": "カラフルファンデーション",
     "cover": "./assets/covers/jacket_s_683.webp",
-    "singers": ["MORE MORE JUMP!", "KAITO"],
+    "singers": [
+      "MORE MORE JUMP!",
+      "KAITO"
+    ],
     "unit": "MORE MORE JUMP!",
-    "defaultTags": ["`26交響"]
+    "defaultTags": [
+      "`26交響"
+    ]
   },
   "惑星ループ": {
     "assetbundleName": "jacket_s_690",
@@ -7002,9 +7274,14 @@
     "assetbundleName": "jacket_s_705",
     "title": "ラズベリー＊モンスター",
     "cover": "./assets/covers/jacket_s_705.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "Leo/need",
+      "初音ミク"
+    ],
+    "unit": "Leo/need",
+    "defaultTags": [
+      "Hoppin'"
+    ]
   },
   "永遠甚だしい": {
     "assetbundleName": "jacket_s_706",
@@ -7090,9 +7367,15 @@
     "assetbundleName": "jacket_s_716",
     "title": "透過する温度",
     "cover": "./assets/covers/jacket_s_716.webp",
-    "singers": ["Vivid BAD SQUAD", "KAITO"],
+    "singers": [
+      "Vivid BAD SQUAD",
+      "KAITO"
+    ],
     "unit": "Vivid BAD SQUAD",
-    "defaultTags": ["`26交響"]
+    "defaultTags": [
+      "`26交響",
+      "FEEL"
+    ]
   },
   "Ribbon": {
     "assetbundleName": "jacket_s_717",
@@ -7100,7 +7383,9 @@
     "cover": "./assets/covers/jacket_s_717.webp",
     "singers": [],
     "unit": "VIRTUAL SINGER",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "幕を下ろそう、パレードへ": {
     "assetbundleName": "jacket_s_718",
@@ -7140,7 +7425,9 @@
     "cover": "./assets/covers/jacket_s_722.webp",
     "singers": [],
     "unit": "",
-    "defaultTags": []
+    "defaultTags": [
+      "セカライ6th"
+    ]
   },
   "ラヴィ": {
     "assetbundleName": "jacket_s_723",
@@ -7152,7 +7439,8 @@
     ],
     "unit": "25時、ナイトコードで。",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "Hoppin'"
     ]
   },
   "ハオ": {
@@ -7209,7 +7497,8 @@
     ],
     "unit": "",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "アルティメットセンパイ": {
@@ -7281,16 +7570,22 @@
     ],
     "unit": "",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "羽歌": {
     "assetbundleName": "jacket_s_740",
     "title": "羽歌",
     "cover": "./assets/covers/jacket_s_740.webp",
-    "singers": ["Vivid BAD SQUAD", "KAITO"],
+    "singers": [
+      "Vivid BAD SQUAD",
+      "KAITO"
+    ],
     "unit": "Vivid BAD SQUAD",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "アイ・メイカー！": {
     "assetbundleName": "jacket_s_741",
@@ -7313,7 +7608,8 @@
     ],
     "unit": "",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "ドリーマーズビート": {
@@ -7330,7 +7626,8 @@
     ],
     "unit": "",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "CHAOS": {
@@ -7393,9 +7690,14 @@
     "assetbundleName": "jacket_s_751",
     "title": "アディショナルメモリー",
     "cover": "./assets/covers/jacket_s_751.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "Leo/need",
+      "鏡音レン"
+    ],
+    "unit": "Leo/need",
+    "defaultTags": [
+      "AWAKE"
+    ]
   },
   "アヤノの幸福理論": {
     "assetbundleName": "jacket_s_752",
@@ -7409,17 +7711,27 @@
     "assetbundleName": "jacket_s_753",
     "title": "空想フォレスト",
     "cover": "./assets/covers/jacket_s_753.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "巡音ルカ"
+    ],
+    "unit": "ワンダーランズ×ショウタイム",
+    "defaultTags": [
+      "FEEL"
+    ]
   },
   "光": {
     "assetbundleName": "jacket_s_754",
     "title": "光",
     "cover": "./assets/covers/jacket_s_754.webp",
-    "singers": ["25時、ナイトコードで。", "MEIKO"],
+    "singers": [
+      "25時、ナイトコードで。",
+      "MEIKO"
+    ],
     "unit": "25時、ナイトコードで。",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "初音狂奏曲第01番「彗惺」": {
     "assetbundleName": "jacket_s_755",
@@ -7470,9 +7782,14 @@
     "assetbundleName": "jacket_s_760",
     "title": "オールイン・ワン",
     "cover": "./assets/covers/jacket_s_760.webp",
-    "singers": ["ワンダーランズ×ショウタイム", "鏡音レン"],
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "鏡音レン"
+    ],
     "unit": "ワンダーランズ×ショウタイム",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "ハイドレンジア": {
     "assetbundleName": "jacket_s_763",
@@ -7503,7 +7820,8 @@
     ],
     "unit": "",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "アブノーマリティ･ダンシンガール": {
@@ -7575,16 +7893,22 @@
     ],
     "unit": "",
     "defaultTags": [
-      "6th感謝祭"
+      "6th感謝祭",
+      "セカライ6th"
     ]
   },
   "天秤、指先で触れて": {
     "assetbundleName": "jacket_s_789",
     "title": "天秤、指先で触れて",
     "cover": "./assets/covers/jacket_s_789.webp",
-    "singers": ["Leo/need", "鏡音リン"],
+    "singers": [
+      "Leo/need",
+      "鏡音リン"
+    ],
     "unit": "Leo/need",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   },
   "ピッコーン！！": {
     "assetbundleName": "jacket_s_790",
@@ -7675,14 +7999,197 @@
     "assetbundleName": "jacket_s_811",
     "title": "ヘレディティ",
     "cover": "./assets/covers/jacket_s_811.webp",
-    "singers": [],
-    "unit": "",
-    "defaultTags": []
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "巡音ルカ"
+    ],
+    "unit": "ワンダーランズ×ショウタイム",
+    "defaultTags": [
+      "セカライ6th"
+    ]
   },
   "こわれちゃった！！": {
     "assetbundleName": "jacket_s_814",
     "title": "こわれちゃった！！",
     "cover": "./assets/covers/jacket_s_814.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "星を探して♭♭": {
+    "assetbundleName": "jacket_s_761",
+    "title": "星を探して♭♭",
+    "cover": "./assets/covers/jacket_s_761.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "PERFECT GREEN。": {
+    "assetbundleName": "jacket_s_769",
+    "title": "PERFECT GREEN。",
+    "cover": "./assets/covers/jacket_s_769.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "レグルス（REMIX）": {
+    "assetbundleName": "jacket_s_777",
+    "title": "レグルス（REMIX）",
+    "cover": "./assets/covers/jacket_s_777.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "キラー（REMIX）": {
+    "assetbundleName": "jacket_s_778",
+    "title": "キラー（REMIX）",
+    "cover": "./assets/covers/jacket_s_778.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "プシ": {
+    "assetbundleName": "jacket_s_782",
+    "title": "プシ",
+    "cover": "./assets/covers/jacket_s_782.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "ULTIM@TE☆BE∀M!!": {
+    "assetbundleName": "jacket_s_783",
+    "title": "ULTIM@TE☆BE∀M!!",
+    "cover": "./assets/covers/jacket_s_783.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "バカ通信": {
+    "assetbundleName": "jacket_s_793",
+    "title": "バカ通信",
+    "cover": "./assets/covers/jacket_s_793.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "ジグソーパズル": {
+    "assetbundleName": "jacket_s_796",
+    "title": "ジグソーパズル",
+    "cover": "./assets/covers/jacket_s_796.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "ラプラスショコラ": {
+    "assetbundleName": "jacket_s_797",
+    "title": "ラプラスショコラ",
+    "cover": "./assets/covers/jacket_s_797.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "ノーモアフィクション": {
+    "assetbundleName": "jacket_s_810",
+    "title": "ノーモアフィクション",
+    "cover": "./assets/covers/jacket_s_810.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "星、ときどき光": {
+    "assetbundleName": "jacket_s_812",
+    "title": "星、ときどき光",
+    "cover": "./assets/covers/jacket_s_812.webp",
+    "singers": [
+      "Leo/need",
+      "MEIKO"
+    ],
+    "unit": "Leo/need",
+    "defaultTags": [
+      "セカライ6th"
+    ]
+  },
+  "at": {
+    "assetbundleName": "jacket_s_813",
+    "title": "at",
+    "cover": "./assets/covers/jacket_s_813.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "Palette": {
+    "assetbundleName": "jacket_s_824",
+    "title": "Palette",
+    "cover": "./assets/covers/jacket_s_824.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "ディスコティックブルー": {
+    "assetbundleName": "jacket_s_825",
+    "title": "ディスコティックブルー",
+    "cover": "./assets/covers/jacket_s_825.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "スロウライト": {
+    "assetbundleName": "jacket_s_826",
+    "title": "スロウライト",
+    "cover": "./assets/covers/jacket_s_826.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "まるで二重振り子のセカイ！": {
+    "assetbundleName": "jacket_s_827",
+    "title": "まるで二重振り子のセカイ！",
+    "cover": "./assets/covers/jacket_s_827.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "プレデター": {
+    "assetbundleName": "jacket_s_828",
+    "title": "プレデター",
+    "cover": "./assets/covers/jacket_s_828.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "再会": {
+    "assetbundleName": "jacket_s_830",
+    "title": "再会",
+    "cover": "./assets/covers/jacket_s_830.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "ミューテーション": {
+    "assetbundleName": "jacket_s_837",
+    "title": "ミューテーション",
+    "cover": "./assets/covers/jacket_s_837.webp",
+    "singers": [],
+    "unit": "",
+    "defaultTags": []
+  },
+  "ダンサーインザバニー": {
+    "assetbundleName": "jacket_s_841",
+    "title": "ダンサーインザバニー",
+    "cover": "./assets/covers/jacket_s_841.webp",
+    "singers": [
+      "ワンダーランズ×ショウタイム",
+      "KAITO"
+    ],
+    "unit": "ワンダーランズ×ショウタイム",
+    "defaultTags": [
+      "セカライ6th"
+    ]
+  },
+  "BOSS": {
+    "assetbundleName": "jacket_s_856",
+    "title": "BOSS",
+    "cover": "./assets/covers/jacket_s_856.webp",
     "singers": [],
     "unit": "",
     "defaultTags": []
@@ -7693,6 +8200,8 @@
     "cover": "",
     "singers": [],
     "unit": "",
-    "defaultTags": ["`26交響inst"]
+    "defaultTags": [
+      "`26交響inst"
+    ]
   }
 }
