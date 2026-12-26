@@ -7,7 +7,7 @@
       "eventType": "1",
       "date": "2022.1.28 - 1.30",
       "location": "幕張メッセ 国際展示場 9-11ホール",
-      "image": "./assets/event_logo/1st.png",
+      "image": "./assets/event_logo/1st.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -278,7 +278,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "セカライ1st"
     },
     {
       "id": 102,
@@ -287,7 +288,7 @@
       "eventType": "1",
       "date": "2023.1.7 - 1.9 & 2023.2.25 - 2.26 ",
       "location": "幕張メッセ 国際展示場 7-8ホール & インテックス大阪4-5号館",
-      "image": "./assets/event_logo/2nd.png",
+      "image": "./assets/event_logo/2nd.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -645,7 +646,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "セカライ2nd"
     },
     {
       "id": 103,
@@ -654,7 +656,7 @@
       "eventType": "1",
       "date": "2024.1.26 - 1.28 & 2024.2.17 - 2.18 ",
       "location": "幕張メッセ 国際展示場 9-10ホール & インテックス大阪4-5号館",
-      "image": "./assets/event_logo/3rd.png",
+      "image": "./assets/event_logo/3rd.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -1024,7 +1026,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "セカライ3rd"
     },
     {
       "id": 104,
@@ -1391,7 +1394,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "セカライ4th"
     },
     {
       "id": 105,
@@ -1400,7 +1404,7 @@
       "eventType": "1",
       "date": "2025.12.12 - 12.14 & 2026.1.23 - 1.25",
       "location": "インテックス大阪4-5号館 & 幕張メッセ 国際展示場 2-3ホール",
-      "image": "./assets/event_logo/5th.png",
+      "image": "./assets/event_logo/5th.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -1782,7 +1786,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "セカライ5th"
     },
     {
       "id": 106,
@@ -1791,7 +1796,7 @@
       "eventType": "1",
       "date": "2026.12.25 - 12.27 & 2027.2.26 - 2.28",
       "location": "ワールド記念ホール & ぴあアリーナMM",
-      "image": "./assets/event_logo/6th.jpg",
+      "image": "./assets/event_logo/6th.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -2089,7 +2094,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "セカライ6th"
     }
   ]
 }

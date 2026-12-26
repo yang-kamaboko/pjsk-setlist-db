@@ -7,7 +7,7 @@
       "eventType": "4",
       "date": "2022.6.11",
       "location": "Online",
-      "image": "./assets/event_logo/Vivid BAD SQUAD 1st CRASH.jpg",
+      "image": "./assets/event_logo/Vivid BAD SQUAD 1st CRASH.webp",
       "performers": [
         "Vivid BAD SQUAD",
         "初音ミク",
@@ -145,7 +145,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "CRASH"
     },
     {
       "id": 402,
@@ -154,7 +155,7 @@
       "eventType": "4",
       "date": "2022.10.09",
       "location": "Online",
-      "image": "./assets/event_logo/2nd ANNIVERSARY SPECIAL STAGE.jpg",
+      "image": "./assets/event_logo/2nd ANNIVERSARY SPECIAL STAGE.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -280,7 +281,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "コネライ2nd"
     },
     {
       "id": 403,
@@ -289,7 +291,7 @@
       "eventType": "4",
       "date": "2023.03.19",
       "location": "Online",
-      "image": "./assets/event_logo/MORE MORE JUMP！ 1st JUMPIN！.jpg",
+      "image": "./assets/event_logo/MORE MORE JUMP！ 1st JUMPIN！.webp",
       "performers": [
         "MORE MORE JUMP!",
         "初音ミク",
@@ -427,7 +429,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "JUMPIN！"
     },
     {
       "id": 404,
@@ -436,7 +439,7 @@
       "eventType": "4",
       "date": "2023.05.21",
       "location": "Online",
-      "image": "./assets/event_logo/Leoneed 1st SPARKLE.jpg",
+      "image": "./assets/event_logo/Leoneed 1st SPARKLE.webp",
       "performers": [
         "Leo/need",
         "初音ミク",
@@ -574,7 +577,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "SPARKLE"
     },
     {
       "id": 405,
@@ -583,7 +587,7 @@
       "eventType": "4",
       "date": "2023.07.09",
       "location": "Online",
-      "image": "./assets/event_logo/25時、ナイトコードで。 1st moment.jpg",
+      "image": "./assets/event_logo/25時、ナイトコードで。 1st moment.webp",
       "performers": [
         "25時、ナイトコードで。",
         "初音ミク",
@@ -721,7 +725,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "moment"
     },
     {
       "id": 406,
@@ -730,7 +735,7 @@
       "eventType": "4",
       "date": "2023.08.06",
       "location": "Online",
-      "image": "./assets/event_logo/ワンダーランズ×ショウタイム 1st STORIES.jpg",
+      "image": "./assets/event_logo/ワンダーランズ×ショウタイム 1st STORIES.webp",
       "performers": [
         "ワンダーランズ×ショウタイム",
         "初音ミク",
@@ -797,41 +802,51 @@
           "date": "2023.07.09 17:00",
           "data": [
             {
-              "songId": "トリコロージュ"
+              "songId": "ショウタイム・ルーラー"
             },
             {
               "type": "mc",
               "text": "MC"
             },
             {
-              "songId": "限りなく灰色へ"
-            },
-            {
-              "songId": "アイディスマイル"
+              "songId": "にっこり^^調査隊のテーマ"
             },
             {
               "type": "mc",
               "text": "MC"
             },
             {
-              "songId": "バグ"
+              "songId": "Glory Steady Go!"
+            },
+            {
+              "type": "mc",
+              "text": "MC"
+            },
+            {
+              "songId": "88☆彡"
             },
             {
               "type": "break",
               "text": "アンコール"
             },
             {
-              "songId": "妄想感傷代償連盟"
+              "songId": "KING"
             },
             {
-              "songId": "ヴィラン"
+              "songId": "ポジティブ☆ダンスタイム",
+              "singers": [
+                "鳳えむ",
+                "草薙寧々",
+                "鏡音リン",
+                "寧々ロボ"
+              ]
             },
             {
               "type": "mc",
               "text": "MC"
             },
             {
-              "songId": "悔やむと書いてミライ"
+              "songId": "セカイはまだ始まってすらいない"
             }
           ]
         },
@@ -840,45 +855,56 @@
           "date": "2023.07.09 20:00",
           "data": [
             {
-              "songId": "トリコロージュ"
+              "songId": "ショウタイム・ルーラー"
             },
             {
               "type": "mc",
               "text": "MC"
             },
             {
-              "songId": "限りなく灰色へ"
-            },
-            {
-              "songId": "アイディスマイル"
+              "songId": "にっこり^^調査隊のテーマ"
             },
             {
               "type": "mc",
               "text": "MC"
             },
             {
-              "songId": "バグ"
+              "songId": "Glory Steady Go!"
+            },
+            {
+              "type": "mc",
+              "text": "MC"
+            },
+            {
+              "songId": "88☆彡"
             },
             {
               "type": "break",
               "text": "アンコール"
             },
             {
-              "songId": "妄想感傷代償連盟"
+              "songId": "KING"
             },
             {
-              "songId": "ヴィラン"
+              "songId": "ポジティブ☆ダンスタイム",
+              "singers": [
+                "鳳えむ",
+                "草薙寧々",
+                "鏡音リン",
+                "寧々ロボ"
+              ]
             },
             {
               "type": "mc",
               "text": "MC"
             },
             {
-              "songId": "悔やむと書いてミライ"
+              "songId": "セカイはまだ始まってすらいない"
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "STORIES"
     },
     {
       "id": 407,
@@ -887,7 +913,7 @@
       "eventType": "4",
       "date": "2023.10.08",
       "location": "Online",
-      "image": "./assets/event_logo/3rd ANNIVERSARY Memorial Stage.jpg",
+      "image": "./assets/event_logo/3rd ANNIVERSARY Memorial Stage.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -1239,7 +1265,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "コネライ3rd"
     },
     {
       "id": 408,
@@ -1248,7 +1275,7 @@
       "eventType": "4",
       "date": "2024.06.15",
       "location": "Online",
-      "image": "./assets/event_logo/Leo／need × Vivid BAD SQUAD RESONANCE BEATS!!.jpg",
+      "image": "./assets/event_logo/Leo／need × Vivid BAD SQUAD RESONANCE BEATS!!.webp",
       "performers": [
         "Leo/need",
         "Vivid BAD SQUAD",
@@ -1373,7 +1400,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "レオビビ"
     },
     {
       "id": 409,
@@ -1382,7 +1410,7 @@
       "eventType": "4",
       "date": "2024.10.6",
       "location": "Online",
-      "image": "./assets/event_logo/4th ANNIVERSARY Brilliant Stage.jpg",
+      "image": "./assets/event_logo/4th ANNIVERSARY Brilliant Stage.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -1706,7 +1734,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "コネライ4th"
     },
     {
       "id": 410,
@@ -1715,7 +1744,7 @@
       "eventType": "4",
       "date": "2025.2.22 - 2.23",
       "location": "Online",
-      "image": "./assets/event_logo/puro-an.png",
+      "image": "./assets/event_logo/puro-an.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -2237,7 +2266,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "プロ×あん"
     },
     {
       "id": 411,
@@ -2246,7 +2276,7 @@
       "eventType": "4",
       "date": "2025.7.27",
       "location": "Online",
-      "image": "./assets/event_logo/Dreamscape.jpg",
+      "image": "./assets/event_logo/Dreamscape.webp",
       "performers": [
         "25時、ナイトコードで。",
         "VIRTUAL SINGER"
@@ -2355,7 +2385,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "ニゴバチャ"
     },
     {
       "id": 412,
@@ -2364,7 +2395,7 @@
       "eventType": "4",
       "date": "2025.11.2",
       "location": "Online",
-      "image": "./assets/event_logo/わん！もあ！HAPPY TIME.jpg",
+      "image": "./assets/event_logo/わん！もあ！HAPPY TIME.webp",
       "performers": [
         "MORE MORE JUMP!",
         "ワンダーランズ×ショウタイム",
@@ -2549,7 +2580,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "わんもあ"
     },
     {
       "id": 413,
@@ -2558,7 +2590,7 @@
       "eventType": "4",
       "date": "2026.5.10",
       "location": "Online",
-      "image": "./assets/event_logo/Parallel Paaaarty!!!!.jpg",
+      "image": "./assets/event_logo/Parallel Paaaarty!!!!.webp",
       "performers": [
         "Leo/need",
         "MORE MORE JUMP!",
@@ -2806,7 +2838,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "PP!!!!!"
     },
     {
       "id": 414,
@@ -2815,7 +2848,7 @@
       "eventType": "4",
       "date": "2026.10.24 - 10.25",
       "location": "Online",
-      "image": "./assets/event_logo/GO Hoppin Parade.jpg",
+      "image": "./assets/event_logo/GO Hoppin Parade.webp",
       "performers": [
         "天馬咲希",
         "花里みのり",
@@ -3104,7 +3137,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "Hoppin'"
     },
     {
       "id": 415,
@@ -3113,7 +3147,7 @@
       "eventType": "4",
       "date": "2026.11.28 - 11.29",
       "location": "Online",
-      "image": "./assets/event_logo/AWAKE Real Pulse.jpg",
+      "image": "./assets/event_logo/AWAKE Real Pulse.webp",
       "performers": [
         "日野森志歩",
         "桐谷遥",
@@ -3383,7 +3417,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "AWAKE"
     },
     {
       "id": 416,
@@ -3392,7 +3427,7 @@
       "eventType": "4",
       "date": "2026.12.19 - 12.20",
       "location": "Online",
-      "image": "./assets/event_logo/FEEL Pure Harmony.jpg",
+      "image": "./assets/event_logo/FEEL Pure Harmony.webp",
       "performers": [
         "星乃一歌",
         "望月穂波",
@@ -3681,7 +3716,8 @@
             }
           ]
         }
-      ]
+      ],
+      "shortTag": "FEEL"
     }
   ]
 }

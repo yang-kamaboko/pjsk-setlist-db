@@ -1,116 +1,186 @@
 <!DOCTYPE html>
-<html lang="zh-JP">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>プロセカ ライブセトリ まとめ | PJSK Live Database</title>
     <meta name="description" content="プロジェクトセカイ（プロセカ）の歴代ライブイベント（セカライ、感謝祭/ファンミーティング、セカイシンフォニー、コネライ）のセットリスト（セトリ）を網羅した非公式データベースです。">
     <meta name="keywords" content="プロセカ, プロジェクトセカイ, セットリスト, セトリ, ライブ, PJSK, Project SEKAI">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="プロセカ ライブ セトリ DB">
-    <meta property="og:description" content="歴代ライブのセトリを網羅！画像保存機能付き。">
-    <meta property="og:url" content=""> 
-    <meta property="og:image" content="./assets/logo_test_2.png">
+    <meta property="og:description" content="歴代ライブのセトリを網羅！画像保存・楽曲履歴検索機能付き。">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="./assets/event_logo/6th.webp">
 
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%2333c6b8'/><text x='50%25' y='66%25' text-anchor='middle' font-size='56' fill='white'>♪</text></svg>">
     <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
-    
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
 
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <nav class="navbar">
-        <div style="font-weight: bold; font-size: 1.2em;">Project Sekai Setlist Archive</div>
-        <div style="font-size:0.8em; color:#999;">Unofficial Setlist Database</div>
+        <div class="navbar-brand">Project Sekai Setlist Archive</div>
+        <div class="navbar-sub">Unofficial Setlist Database</div>
     </nav>
 
-    <div class="intro-section">
-    <h1>セットリストのセカイ</h1>
-    <p style="font-size:0.9em; opacity:0.9;">
-        プロジェクトセカイ COLORFUL LIVE・Anniversary 感謝祭・セカイシンフォニー・コネクトライブの全楽曲・出演者情報まとめ
-    </p>
-</div>
+    <header class="intro-section">
+        <h1>セットリストのセカイ</h1>
+        <p>
+            プロジェクトセカイ COLORFUL LIVE・Anniversary 感謝祭・セカイシンフォニー・コネクトライブの全楽曲・出演者情報まとめ
+        </p>
+    </header>
 
-    <div class="view-toggle">
-        <button class="view-btn ranking-main-btn" onclick="switchView('ranking')">
+    <div class="global-search-wrapper">
+        <div class="global-search-box">
+            <i class="fas fa-search global-search-icon" aria-hidden="true"></i>
+            <input
+                type="text"
+                inputmode="search"
+                id="globalSearchInput"
+                class="global-search-input"
+                placeholder="楽曲名・キャラクター・声優・公演名で検索..."
+                autocomplete="off"
+                aria-label="楽曲や公演を検索"
+            >
+            <button type="button" id="globalSearchClear" class="global-search-clear hidden" aria-label="検索をクリア">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="globalSearchResults" class="global-search-results" role="listbox"></div>
+        </div>
+    </div>
+
+    <div class="view-toggle" role="tablist" aria-label="表示切替">
+        <button type="button" class="view-btn ranking-main-btn" data-view="ranking">
             <i class="fas fa-trophy"></i> 楽曲 歌唱回数 ランキング
         </button>
 
-        <button class="view-btn" onclick="switchView('1')">
+        <button type="button" class="view-btn" data-view="1">
             <i class="fas fa-music"></i> セカライ
         </button>
-        <button class="view-btn" onclick="switchView('2')">
+        <button type="button" class="view-btn" data-view="2">
             <i class="fas fa-microphone"></i> 感謝祭/ファンミ
         </button>
-        <button class="view-btn" onclick="switchView('3')">
+        <button type="button" class="view-btn" data-view="3">
             <i class="fas fa-user-tie"></i> シンフォニー
         </button>
-        <button class="view-btn" onclick="switchView('4')">
+        <button type="button" class="view-btn" data-view="4">
             <i class="fas fa-wifi"></i> コネライ
         </button>
     </div>
 
-    <div class="container">
-        <div id="listView">
+    <main class="container">
+        <section id="listView" class="hidden">
+            <div class="list-toolbar">
+                <div id="listCountLabel" class="list-count-label"></div>
+                <div id="listSortToggle" class="sort-toggle-group" role="group" aria-label="並び替え">
+                    <button type="button" class="sort-btn active" data-sort="desc">
+                        <i class="fas fa-sort-amount-down"></i> 新しい順
+                    </button>
+                    <button type="button" class="sort-btn" data-sort="asc">
+                        <i class="fas fa-sort-amount-up"></i> 古い順
+                    </button>
+                </div>
+            </div>
             <div id="results" class="grid-container"></div>
-        </div>
+        </section>
 
-        <div id="rankingView" style="display:none;">
+        <section id="rankingView">
             <div class="ranking-filters">
-                <div class="filter-label">集計対象:</div>
-                <button class="filter-chip active" onclick="toggleRankFilter('1', this)">セカライ</button>
-                <button class="filter-chip active" onclick="toggleRankFilter('2', this)">感謝祭</button>
-                <button class="filter-chip active" onclick="toggleRankFilter('3', this)">シンフォニー</button>
-                <button class="filter-chip active" onclick="toggleRankFilter('4', this)">コネライ</button>
+                <div class="filter-group">
+                    <div class="filter-label">集計対象</div>
+                    <div id="rankTypeFilters" class="filter-chip-row">
+                        <button type="button" class="filter-chip active" data-type="1">セカライ</button>
+                        <button type="button" class="filter-chip active" data-type="2">感謝祭</button>
+                        <button type="button" class="filter-chip active" data-type="3">シンフォニー</button>
+                        <button type="button" class="filter-chip active" data-type="4">コネライ</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-label">ユニット絞り込み</div>
+                    <div id="rankUnitFilters" class="unit-chip-row"></div>
+                </div>
+
+                <div class="ranking-search-bar">
+                    <div class="ranking-keyword-wrap">
+                        <i class="fas fa-filter"></i>
+                        <input
+                            type="search"
+                            id="rankKeywordInput"
+                            class="ranking-keyword-input"
+                            placeholder="曲名・歌唱メンバーで絞り込み..."
+                            autocomplete="off"
+                        >
+                    </div>
+                    <span id="rankingSummary" class="ranking-summary"></span>
+                </div>
             </div>
 
             <div id="rankingList" class="ranking-list"></div>
-        </div>
+        </section>
+    </main>
 
-        <div id="statsView" class="stats-container">
-            </div>
-    </div>
-
-    <div id="detailModal" class="modal-overlay" onclick="closeModal(event)">
+    <!-- 公演詳細モーダル -->
+    <div id="detailModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-content">
             <img id="modalWatermark" src="" alt="">
-            <span class="close-btn" onclick="closeModal(event, true)">&times;</span>
+            <button type="button" class="close-btn" data-close-modal="detail" aria-label="閉じる">&times;</button>
             <h2 id="modalTitle">Event Title</h2>
-            <div id="modalDate" style="color:#666; margin-bottom:10px; font-size:0.9em;"></div>
-            <div id="modalPerformers" style="color:#444; margin-bottom:20px; font-size:0.9em; line-height:1.5; padding-bottom:15px; border-bottom:1px solid #eee;"></div>
-            <div class="setlist-header">            
-                <div class="setlist-title">Setlist</div>       
+            <div id="modalDate" class="modal-date"></div>
+            <div id="modalPerformers" class="modal-performers"></div>
+
+            <div class="setlist-header">
+                <div class="setlist-title">Setlist</div>
                 <div id="sessionToggles" class="session-switch-group"></div>
-                <button class="save-btn" onclick="saveSetlistImage()">
-                    <i class="fas fa-camera"></i> 保存
-                </button>
+                <div class="modal-header-actions">
+                    <button type="button" id="copyEventLinkBtn" class="copy-link-btn" title="この公演のURLをコピー">
+                        <i class="fas fa-link"></i> リンク
+                    </button>
+                    <button type="button" id="saveSetlistBtn" class="save-btn">
+                        <i class="fas fa-camera"></i> 保存
+                    </button>
+                </div>
             </div>
-            
+
             <div id="modalSongs"></div>
 
             <div class="modal-bottom-actions">
-                <button class="modal-close-bottom-btn" onclick="closeModal(event, true)">
+                <button type="button" class="modal-close-bottom-btn" data-close-modal="detail">
                     <i class="fas fa-times"></i> 閉じる
                 </button>
             </div>
         </div>
     </div>
 
-    <div id="tagInfoPopup" class="tag-popup-overlay" onclick="closeTagPopup(event)">
+    <!-- 単曲 歌唱履歴モーダル -->
+    <div id="songModal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="楽曲の歌唱履歴">
+        <div class="modal-content song-modal-content">
+            <button type="button" class="close-btn" data-close-modal="song" aria-label="閉じる">&times;</button>
+            <div id="songModalBody"></div>
+            <div class="modal-bottom-actions">
+                <button type="button" class="modal-close-bottom-btn" data-close-modal="song">
+                    <i class="fas fa-times"></i> 閉じる
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- タグ詳細ポップアップ (タッチ端末) -->
+    <div id="tagInfoPopup" class="tag-popup-overlay" role="dialog" aria-modal="true" aria-labelledby="tagPopupTitle">
         <div class="tag-popup-content">
             <div class="tag-popup-header">
                 <span id="tagPopupTitle">演唱履歴</span>
-                <span class="tag-popup-close" onclick="closeTagPopup(event, true)">&times;</span>
+                <button type="button" class="tag-popup-close" data-close-modal="tagPopup" aria-label="閉じる">&times;</button>
             </div>
             <div id="tagPopupBody" class="tag-popup-body"></div>
         </div>
     </div>
-    
-    <script src="main.js"></script>
+
+    <script type="module" src="js/app.js"></script>
 </body>
 </html>
