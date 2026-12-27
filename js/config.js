@@ -85,9 +85,10 @@ export const unitLogos = {
 
 export const EVENT_TYPES = {
     "1": { id: "1", name: "セカライ", shortName: "セカライ", bannerText: "セカライ", bannerClass: "banner-sekalai", tagClass: "tag-sekalai" },
-    "2": { id: "2", name: "感謝祭/ファンミ", shortName: "感謝祭", bannerText: "感謝祭", bannerClass: "banner-kanshasai", tagClass: "tag-kanshasai" },
+    "2": { id: "2", name: "感謝祭", shortName: "感謝祭", bannerText: "感謝祭", bannerClass: "banner-kanshasai", tagClass: "tag-kanshasai" },
     "3": { id: "3", name: "シンフォニー", shortName: "シンフォ", bannerText: "シンフォ", bannerClass: "banner-symphony", tagClass: "tag-symphony" },
     "4": { id: "4", name: "コネライ", shortName: "コネライ", bannerText: "コネライ", bannerClass: "banner-connect", tagClass: "tag-connect" },
+    "5": { id: "5", name: "ファンミーティング", shortName: "ファンミ", bannerText: "ファンミ", bannerClass: "banner-fanmeeting", tagClass: "tag-fanmeeting" },
 };
 
 export const UNIT_FILTER_OPTIONS = [
@@ -150,7 +151,10 @@ export function getTagClassByType(eventType, tagText = "") {
     if (eventType && EVENT_TYPES[String(eventType)]) {
         return EVENT_TYPES[String(eventType)].tagClass;
     }
-    if (tagText.includes("感謝祭") || tagText.includes("感谢祭") || tagText.includes("ファンミ") || tagText.includes("FAN")) {
+    if (tagText.includes("ファンミ") || tagText.includes("FAN")) {
+        return "tag-fanmeeting";
+    }
+    if (tagText.includes("感謝祭") || tagText.includes("感谢祭")) {
         return "tag-kanshasai";
     }
     if (tagText.includes("交響") || tagText.includes("交响") || tagText.includes("シンフォ")) {

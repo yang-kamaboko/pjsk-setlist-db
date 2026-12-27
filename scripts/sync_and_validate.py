@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 EVENT_FILES = [
     "data_sekalai.json",
     "data_kanshasai.json",
+    "data_fanmeeting.json",
     "data_symphony.json",
     "data_connect.json",
 ]

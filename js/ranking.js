@@ -1,7 +1,7 @@
 import { escapeHtml, EVENT_TYPES, UNIT_FILTER_OPTIONS } from "./config.js";
 import { store } from "./data.js";
 
-let rankFilters = ["1", "2", "3", "4"];
+let rankFilters = ["1", "2", "3", "4", "5"];
 let unitFilter = "all";
 let keywordFilter = "";
 let rankingLimit = 30;

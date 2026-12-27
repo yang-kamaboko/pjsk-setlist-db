@@ -27,7 +27,7 @@ export function parseHash() {
     if (view) {
         return { view };
     }
-    if (raw === "ranking" || ["1", "2", "3", "4"].includes(raw)) {
+    if (raw === "ranking" || ["1", "2", "3", "4", "5"].includes(raw)) {
         return { view: raw };
     }
     return { view: "ranking" };

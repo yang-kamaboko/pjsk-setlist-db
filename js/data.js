@@ -17,9 +17,10 @@ function normalizeSongUnit(rawUnit) {
 }
 
 export async function loadAllData() {
-    const [sekalai, kanshasai, symphony, connect, songLibraryResult] = await Promise.all([
+    const [sekalai, kanshasai, fanmeeting, symphony, connect, songLibraryResult] = await Promise.all([
         fetch("data_sekalai.json").then((r) => r.json()),
         fetch("data_kanshasai.json").then((r) => r.json()),
+        fetch("data_fanmeeting.json").then((r) => r.json()),
         fetch("data_symphony.json").then((r) => r.json()),
         fetch("data_connect.json").then((r) => r.json()),
         fetch("songs.json").then((r) => r.json()),
@@ -29,6 +30,7 @@ export async function loadAllData() {
     const merged = [
         ...getEvents(sekalai),
         ...getEvents(kanshasai),
+        ...getEvents(fanmeeting),
         ...getEvents(symphony),
         ...getEvents(connect),
     ];
@@ -167,6 +169,7 @@ export function getPremiereStatus(songId, event) {
             "2": "感謝祭初",
             "3": "交響初",
             "4": "コネライ初",
+            "5": "ファンミ初",
         };
         return { kind: "series", label: seriesLabels[eType] || "初", eventType: eType };
     }

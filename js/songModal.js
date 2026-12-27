@@ -41,7 +41,7 @@ export function openSongModal(songId) {
     if (!overlay || !body) return false;
 
     // Count by event type
-    const typeCounts = { "1": 0, "2": 0, "3": 0, "4": 0 };
+    const typeCounts = { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0 };
     rec.events.forEach((ev) => {
         if (typeCounts[ev.eventType] !== undefined) typeCounts[ev.eventType]++;
     });

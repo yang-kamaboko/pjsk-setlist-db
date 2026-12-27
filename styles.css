@@ -345,6 +345,11 @@ body.modal-open {
     box-shadow: inset 0 2px 3px rgba(255, 255, 255, 0.4), 0 4px 15px rgba(2, 136, 209, 0.48);
 }
 
+.view-btn.active[data-view="5"] {
+    background: linear-gradient(to bottom, #43e97b, #16a085);
+    box-shadow: inset 0 2px 3px rgba(255, 255, 255, 0.4), 0 4px 15px rgba(22, 160, 133, 0.48);
+}
+
 /* === Main Container === */
 .container {
     max-width: 1000px;
@@ -523,6 +528,12 @@ body.modal-open {
     background: linear-gradient(135deg, #00c6ff, #0072ff);
 }
 
+.banner-fanmeeting,
+.tag-fanmeeting {
+    background: linear-gradient(135deg, #2ecc71, #16a085);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
 .tag-inactive {
     background-color: #e4e7ec;
     color: #999;
@@ -607,6 +618,7 @@ body.modal-open {
 .filter-chip.active[data-type="2"] { background: linear-gradient(135deg, #f09819, #edde5d); }
 .filter-chip.active[data-type="3"] { background: linear-gradient(135deg, #ab47bc, #7b1fa2); }
 .filter-chip.active[data-type="4"] { background: linear-gradient(135deg, #00c6ff, #0072ff); }
+.filter-chip.active[data-type="5"] { background: linear-gradient(135deg, #2ecc71, #16a085); }
 
 .unit-chip-row {
     display: flex;
@@ -692,7 +704,7 @@ body.modal-open {
     padding: 7px 14px;
     margin-bottom: 8px;
     display: grid;
-    grid-template-columns: 46px 46px 1fr 78px 240px;
+    grid-template-columns: 46px 46px 1fr 78px 295px;
     align-items: center;
     gap: 14px;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
@@ -1433,7 +1445,7 @@ body.modal-open {
 
 .song-stat-breakdown {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     gap: 8px;
     margin: 16px 0;
 }
@@ -1694,14 +1706,25 @@ body.modal-open {
     .view-toggle {
         width: 100%;
         padding: 0 10px;
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 8px;
     }
 
+    .ranking-main-btn {
+        grid-column: 1 / -1;
+    }
+
     .view-btn:not(.ranking-main-btn) {
-        flex: 0 0 calc(50% - 4px);
+        grid-column: span 2;
         min-width: 0;
-        font-size: 0.88em;
-        padding: 11px 6px;
+        font-size: 0.84em;
+        padding: 11px 4px;
+    }
+
+    .view-btn:not(.ranking-main-btn):nth-of-type(5),
+    .view-btn:not(.ranking-main-btn):nth-of-type(6) {
+        grid-column: span 3;
     }
 
     .mobile-hidden {
@@ -1841,14 +1864,20 @@ body.modal-open {
 
     .filter-chip-row {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 6px;
     }
 
     .filter-chip {
+        grid-column: span 2;
         min-width: 0;
         padding: 8px 4px;
-        font-size: 0.82em;
+        font-size: 0.8em;
+    }
+
+    .filter-chip:nth-child(4),
+    .filter-chip:nth-child(5) {
+        grid-column: span 3;
     }
 
     .modal-overlay {
@@ -1867,6 +1896,7 @@ body.modal-open {
     #modalWatermark {
         right: 46px;
         height: 54px;
+        opacity: 0.22;
     }
 
     .song-left-col,
@@ -1898,10 +1928,9 @@ body.modal-open {
         justify-content: center;
     }
     .song-stat-breakdown {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
     }
 }
-
 
 /* === Navbar Theme Toggle === */
 .navbar-right {
@@ -1932,27 +1961,24 @@ body.modal-open {
     transform: rotate(-12deg);
 }
 
-/* === Premiere Badges (Top-Left of Cover & Timeline) === */
-.badge-top-left {
-    position: absolute;
-    top: 2px;
-    left: 2px;
-    padding: 1px 5px;
+/* === Premiere Badges (Inline beside Title & in Song Timeline) === */
+.premiere-inline-pill {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 6px;
     border-radius: 4px;
-    font-size: 0.58em;
+    font-size: 0.64em;
     font-weight: 700;
     color: #fff;
-    line-height: 1.25;
+    line-height: 1.45;
+    vertical-align: middle;
     white-space: nowrap;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
-    z-index: 10;
-    pointer-events: none;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.22);
     letter-spacing: 0.2px;
 }
 
 .badge-premiere-overall {
     background: linear-gradient(135deg, #ff6b9d, #ffb347);
-    border: 1px solid rgba(255, 255, 255, 0.45);
 }
 
 .badge-premiere-type-1 {
@@ -1969,6 +1995,10 @@ body.modal-open {
 
 .badge-premiere-type-4 {
     background: linear-gradient(135deg, #00b4db, #0072ff);
+}
+
+.badge-premiere-type-5 {
+    background: linear-gradient(135deg, #2ecc71, #16a085);
 }
 
 .tag-premiere-inline {
@@ -2304,12 +2334,13 @@ body.modal-open {
 }
 
 [data-theme="dark"] .session-btn {
+    background: #242c3a;
     color: #9aa6b8;
 }
 
 [data-theme="dark"] .session-btn.active {
-    background: #273244;
-    color: #5eead4;
+    background: var(--primary-dark);
+    color: #ffffff;
 }
 
 [data-theme="dark"] .copy-link-btn,

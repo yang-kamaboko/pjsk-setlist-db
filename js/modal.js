@@ -365,7 +365,7 @@ function renderSongs(rawSetlist) {
                 const displayCover = item.cover || songInfo.cover || SAFE_PLACEHOLDER;
                 const displayTitle = item.title || songInfo.title;
 
-                // Auto-premiere badge (top-left of cover)
+                // Auto-premiere badge (rendered inline next to song title to never overlap cover badges)
                 let premiereHtml = "";
                 const premiere = getPremiereStatus(songId, currentEventData);
                 if (premiere) {
@@ -373,7 +373,7 @@ function renderSongs(rawSetlist) {
                         premiere.kind === "overall"
                             ? "badge-premiere-overall"
                             : `badge-premiere-type-${premiere.eventType}`;
-                    premiereHtml = `<div class="badge-top-left ${pClass}">${escapeHtml(premiere.label)}</div>`;
+                    premiereHtml = `<span class="premiere-inline-pill ${pClass}">${escapeHtml(premiere.label)}</span>`;
                 }
 
                 const liveHtml = item.liveVocals
@@ -438,14 +438,13 @@ function renderSongs(rawSetlist) {
                         <div class="song-body">
                             <div class="song-left-col">
                                 <img src="${escapeHtml(displayCover)}" class="song-cover-img" alt="cover" loading="lazy">
-                                ${premiereHtml}
                                 ${liveHtml}
                                 ${shortHtml}
                                 ${medleyHtml}
                             </div>
                             <div class="song-info">
                                 <div class="song-title">
-                                    <span class="song-number-inline">#${globalIndex}</span>${escapeHtml(displayTitle)}${diffBadgeHtml}
+                                    <span class="song-number-inline">#${globalIndex}</span>${escapeHtml(displayTitle)}${premiereHtml}${diffBadgeHtml}
                                 </div>
                                 <div class="singer-tags">${singersHtml}</div>
                             </div>
