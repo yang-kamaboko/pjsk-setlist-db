@@ -1394,6 +1394,10 @@ body.modal-open {
 }
 
 /* === Song History Modal === */
+#songModal {
+    z-index: 1200;
+}
+
 .song-modal-content {
     max-width: 640px;
 }

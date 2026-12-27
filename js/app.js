@@ -2,6 +2,7 @@ import { getEventById, loadAllData } from "./data.js";
 import { initListControls, renderList } from "./list.js";
 import {
     closeEventModal,
+    getCurrentEventState,
     isEventModalOpen,
     initEventModal,
     openEventModal,
@@ -71,7 +72,17 @@ function handleOpenEvent(eventId, tabIndex = 0, { updateHash = true } = {}) {
         switchView("ranking", { updateHash: false });
     }
 
-    openEventModal(eventId, tabIndex);
+    // If the exact same event & tab is already open underneath (e.g. returning from songModal via Back), keep scroll position
+    const current = getCurrentEventState();
+    const sameAlreadyOpen =
+        isEventModalOpen() &&
+        current.event &&
+        String(current.event.id) === String(eventId) &&
+        current.tabIndex === (Number(tabIndex) || 0);
+
+    if (!sameAlreadyOpen) {
+        openEventModal(eventId, tabIndex);
+    }
     syncBodyScrollLock();
 
     if (updateHash) {
@@ -79,8 +90,10 @@ function handleOpenEvent(eventId, tabIndex = 0, { updateHash = true } = {}) {
     }
 }
 
-function handleOpenSong(songId, { updateHash = true } = {}) {
-    closeEventModal({ silent: true });
+function handleOpenSong(songId, { updateHash = true, keepEventOpen = false } = {}) {
+    if (!keepEventOpen) {
+        closeEventModal({ silent: true });
+    }
     const ok = openSongModal(songId);
     if (!ok) return;
     syncBodyScrollLock();
@@ -94,15 +107,24 @@ function handleRoute(route) {
     if (route.eventId) {
         const ev = getEventById(route.eventId);
         const bgView = route.view || (ev ? ev._eventType : currentView || "ranking");
-        switchView(bgView, { updateHash: false });
+        const alreadyShowingBg = currentView === bgView && (
+            bgView === "ranking"
+                ? document.getElementById("rankingList").children.length > 0
+                : document.getElementById("results").children.length > 0
+        );
+        if (!alreadyShowingBg) {
+            switchView(bgView, { updateHash: false });
+        }
         handleOpenEvent(route.eventId, route.tab || 0, { updateHash: false });
         return;
     }
 
     if (route.songId) {
         const bgView = route.view || currentView || "ranking";
-        switchView(bgView, { updateHash: false });
-        handleOpenSong(route.songId, { updateHash: false });
+        if (!isEventModalOpen()) {
+            switchView(bgView, { updateHash: false });
+        }
+        handleOpenSong(route.songId, { updateHash: false, keepEventOpen: isEventModalOpen() });
         return;
     }
 
@@ -204,7 +226,7 @@ async function bootstrap() {
     });
 
     initEventModal({
-        onOpenSong: (songId) => handleOpenSong(songId),
+        onOpenSong: (songId) => handleOpenSong(songId, { keepEventOpen: true }),
         onJumpToEvent: (eventId, tab) => handleOpenEvent(eventId, tab),
         onTabChange: (eventId, tab) => {
             setHash(buildEventHash(eventId, tab, currentView), { replace: true });
@@ -219,6 +241,13 @@ async function bootstrap() {
         onJumpToEvent: (eventId, tab) => handleOpenEvent(eventId, tab),
         onClose: () => {
             syncBodyScrollLock();
+            if (isEventModalOpen()) {
+                const { event, tabIndex } = getCurrentEventState();
+                if (event) {
+                    setHash(buildEventHash(event.id, tabIndex, currentView));
+                    return;
+                }
+            }
             setHash(buildViewHash(currentView));
         },
     });
