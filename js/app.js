@@ -154,7 +154,35 @@ function bindNavigationAndKeyboard() {
     });
 }
 
+function initThemeToggle() {
+    const btn = document.getElementById("themeToggleBtn");
+    if (!btn) return;
+
+    const updateIcon = () => {
+        const isDark = document.documentElement.dataset.theme === "dark";
+        btn.innerHTML = isDark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+        btn.setAttribute("aria-label", isDark ? "ライトモードに切替" : "ダークモードに切替");
+        btn.title = isDark ? "ライトモードに切替" : "ダークモードに切替";
+    };
+
+    updateIcon();
+
+    btn.addEventListener("click", () => {
+        const nextDark = document.documentElement.dataset.theme !== "dark";
+        if (nextDark) {
+            document.documentElement.dataset.theme = "dark";
+        } else {
+            delete document.documentElement.dataset.theme;
+        }
+        try {
+            localStorage.setItem("pjsk_theme", nextDark ? "dark" : "light");
+        } catch {}
+        updateIcon();
+    });
+}
+
 async function bootstrap() {
+    initThemeToggle();
     try {
         await loadAllData();
     } catch (error) {

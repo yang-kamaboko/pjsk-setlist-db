@@ -1901,3 +1901,551 @@ body.modal-open {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+
+/* === Navbar Theme Toggle === */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-toggle-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--border-color);
+    background: #f4f6f9;
+    color: #555;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95em;
+    flex-shrink: 0;
+    transition: background 0.2s, color 0.2s, transform 0.15s;
+}
+
+.theme-toggle-btn:hover {
+    background: #e6f7f5;
+    color: var(--primary-dark);
+    transform: rotate(-12deg);
+}
+
+/* === Premiere Badges (Top-Left of Cover & Timeline) === */
+.badge-top-left {
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.58em;
+    font-weight: 700;
+    color: #fff;
+    line-height: 1.25;
+    white-space: nowrap;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+    z-index: 10;
+    pointer-events: none;
+    letter-spacing: 0.2px;
+}
+
+.badge-premiere-overall {
+    background: linear-gradient(135deg, #ff6b9d, #ffb347);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.badge-premiere-type-1 {
+    background: linear-gradient(135deg, #ff5f6d, #ff9966);
+}
+
+.badge-premiere-type-2 {
+    background: linear-gradient(135deg, #f09819, #e5b80b);
+}
+
+.badge-premiere-type-3 {
+    background: linear-gradient(135deg, #9c27b0, #5e35b1);
+}
+
+.badge-premiere-type-4 {
+    background: linear-gradient(135deg, #00b4db, #0072ff);
+}
+
+.tag-premiere-inline {
+    background: linear-gradient(135deg, #ff6b9d, #ffb347);
+    color: #fff;
+    font-weight: 700;
+}
+
+.song-history-item.is-premiere-item {
+    border-color: rgba(255, 138, 101, 0.45);
+    background: linear-gradient(135deg, rgba(255, 107, 157, 0.06), rgba(255, 179, 71, 0.06));
+}
+
+/* === Session Diff Highlight Mode === */
+.diff-toggle-btn {
+    border: 1.5px solid #d5e2ea;
+    background: #f3f7fa;
+    color: #466074;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.84em;
+    font-weight: 700;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.18s;
+}
+
+.diff-toggle-btn:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-dark);
+}
+
+.diff-toggle-btn.active {
+    background: linear-gradient(135deg, #ff6b9d, #ff9f43);
+    border-color: transparent;
+    color: #fff;
+    box-shadow: 0 3px 10px rgba(255, 120, 120, 0.35);
+}
+
+.diff-summary-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    background: #fff7f2;
+    border: 1px solid #ffd5be;
+    border-radius: 10px;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    font-size: 0.84em;
+    color: #5c4033;
+}
+
+.diff-summary-bar i {
+    color: #ff6b6b;
+}
+
+.diff-summary-chip {
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.9em;
+}
+
+.diff-summary-chip.is-diff {
+    background: linear-gradient(135deg, #ff6b9d, #ff9f43);
+    color: #fff;
+}
+
+.diff-summary-chip.is-common {
+    background: #e9edf2;
+    color: #666;
+}
+
+.song-row.is-session-diff {
+    box-shadow: inset 4px 0 0 #ff6b9d, 0 2px 8px rgba(255, 107, 157, 0.18);
+}
+
+.song-row.is-session-common {
+    opacity: 0.42;
+    filter: grayscale(0.35);
+}
+
+.song-row.is-session-common:hover {
+    opacity: 0.85;
+    filter: none;
+}
+
+.diff-inline-pill {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #ff6b9d, #ff9f43);
+    color: #fff;
+    font-size: 0.68em;
+    font-weight: 700;
+    vertical-align: middle;
+    line-height: 1.4;
+}
+
+/* === Export Session Pill === */
+.export-session-pill {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 0.52em;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--primary-color);
+    color: #fff;
+    margin-left: 4px;
+}
+
+/* === Dark Mode === */
+[data-theme="dark"] {
+    --bg-color: #11151c;
+    --surface-color: #1c222d;
+    --text-color: #e8edf5;
+    --text-muted: #9aa6b8;
+    --border-color: #2c3545;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+    background: #171c25;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: #3a4559;
+}
+
+[data-theme="dark"] .navbar {
+    background: #171c25;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] .navbar-sub {
+    color: #8b98ad;
+}
+
+[data-theme="dark"] .theme-toggle-btn {
+    background: #242c3a;
+    border-color: #344054;
+    color: #ffd54f;
+}
+
+[data-theme="dark"] .theme-toggle-btn:hover {
+    background: #2f3a4d;
+    color: #ffe082;
+}
+
+[data-theme="dark"] .intro-section {
+    background: linear-gradient(120deg, #1b7f78, #196b85, #1b7f78, #196b85);
+    background-size: 300% 300%;
+}
+
+[data-theme="dark"] .global-search-box {
+    background: #1f2633;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    border-color: #2f3a4d;
+}
+
+[data-theme="dark"] .global-search-input::placeholder,
+[data-theme="dark"] .ranking-keyword-input::placeholder {
+    color: #7e8ba0;
+}
+
+[data-theme="dark"] .global-search-clear {
+    background: #2c3545;
+    color: #cbd5e1;
+}
+
+[data-theme="dark"] .global-search-results {
+    background: #1c222d;
+    border-color: #2f3a4d;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+}
+
+[data-theme="dark"] .search-group-title {
+    color: #9aa6b8;
+    border-bottom-color: #2a3342;
+}
+
+[data-theme="dark"] .search-result-item:hover {
+    background: #253140;
+}
+
+[data-theme="dark"] .search-item-badge {
+    background: rgba(51, 198, 184, 0.18);
+    color: #5eead4;
+}
+
+[data-theme="dark"] .view-btn:not(.active) {
+    background: linear-gradient(135deg, #212836, #1a202b);
+    color: #cfd8e5;
+    border-color: #2c3545;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .view-btn.ranking-main-btn:not(.active) {
+    border-color: #c9a227;
+    color: #ffd54f;
+}
+
+[data-theme="dark"] .list-count-label,
+[data-theme="dark"] .filter-label,
+[data-theme="dark"] .song-history-heading {
+    color: #d8e1ee;
+}
+
+[data-theme="dark"] .sort-toggle-group {
+    background: #1c222d;
+    border: 1px solid #2c3545;
+}
+
+[data-theme="dark"] .sort-btn:not(.active) {
+    color: #9aa6b8;
+}
+
+[data-theme="dark"] .event-card {
+    background-color: #232b38;
+}
+
+[data-theme="dark"] .ranking-filters,
+[data-theme="dark"] .ranking-row {
+    background: #1c222d;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .filter-chip:not(.active) {
+    background: #242c3a;
+    border-color: #344054;
+    color: #b7c2d4;
+}
+
+[data-theme="dark"] .filter-chip.active {
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+}
+
+[data-theme="dark"] .unit-chip:not(.active) {
+    background: #242c3a;
+    border-color: #344054;
+    color: #b7c2d4;
+}
+
+[data-theme="dark"] .ranking-search-bar {
+    border-top-color: #2c3545;
+}
+
+[data-theme="dark"] .ranking-keyword-wrap {
+    background: #141922;
+    border-color: #2c3545;
+}
+
+[data-theme="dark"] .ranking-summary {
+    color: #5eead4;
+}
+
+[data-theme="dark"] .rank-count-box,
+[data-theme="dark"] .rank-count-mobile {
+    background: rgba(51, 198, 184, 0.16);
+    color: #5eead4;
+}
+
+[data-theme="dark"] .rank-count-num {
+    color: #5eead4;
+}
+
+[data-theme="dark"] .tag-inactive {
+    background-color: #283140;
+    color: #7c899e;
+    border-color: #364154;
+}
+
+[data-theme="dark"] .rank-tag[data-tooltip]:not([data-tooltip=""]):hover::after {
+    background: #252e3d;
+    color: #5eead4;
+    border-color: #3a465c;
+}
+
+[data-theme="dark"] .rank-tag[data-tooltip]:not([data-tooltip=""]):hover::before {
+    border-top-color: #252e3d;
+}
+
+[data-theme="dark"] .ranking-load-more-btn {
+    background: #1c222d;
+    border-color: #344054;
+    color: #b7c2d4;
+}
+
+[data-theme="dark"] .ranking-load-more-btn:hover {
+    background: #252e3d;
+    color: #fff;
+}
+
+[data-theme="dark"] .modal-overlay {
+    background: rgba(5, 8, 14, 0.76);
+}
+
+[data-theme="dark"] .modal-content {
+    background: #1c222d;
+    border: 1px solid #2c3545;
+}
+
+[data-theme="dark"] .close-btn {
+    background: rgba(36, 44, 58, 0.9);
+    color: #b7c2d4;
+}
+
+[data-theme="dark"] .close-btn:hover {
+    background: #313c4f;
+    color: #fff;
+}
+
+[data-theme="dark"] .modal-date,
+[data-theme="dark"] .modal-performers,
+[data-theme="dark"] .performers-label {
+    color: #cbd5e1;
+}
+
+[data-theme="dark"] .modal-performers,
+[data-theme="dark"] .modal-bottom-actions {
+    border-color: #2c3545;
+}
+
+[data-theme="dark"] .session-switch-group {
+    background: #141922;
+}
+
+[data-theme="dark"] .session-btn {
+    color: #9aa6b8;
+}
+
+[data-theme="dark"] .session-btn.active {
+    background: #273244;
+    color: #5eead4;
+}
+
+[data-theme="dark"] .copy-link-btn,
+[data-theme="dark"] .diff-toggle-btn {
+    background: #263042;
+    border-color: #364359;
+    color: #cfd8e5;
+}
+
+[data-theme="dark"] .diff-toggle-btn.active {
+    background: linear-gradient(135deg, #ff6b9d, #ff9f43);
+    border-color: transparent;
+    color: #fff;
+}
+
+[data-theme="dark"] .save-btn {
+    background: var(--primary-dark);
+}
+
+[data-theme="dark"] .save-btn:hover {
+    background: var(--primary-color);
+}
+
+[data-theme="dark"] .diff-summary-bar {
+    background: rgba(255, 107, 157, 0.12);
+    border-color: rgba(255, 138, 101, 0.35);
+    color: #f3d5d5;
+}
+
+[data-theme="dark"] .diff-summary-chip.is-common {
+    background: #2b3546;
+    color: #9aa6b8;
+}
+
+[data-theme="dark"] .song-row {
+    background: #212836;
+    border-bottom-color: #2c3545;
+}
+
+[data-theme="dark"] .song-row.rainbow-bg {
+    background: linear-gradient(
+        120deg,
+        rgba(255, 120, 150, 0.24),
+        rgba(255, 175, 100, 0.22),
+        rgba(240, 225, 110, 0.2),
+        rgba(90, 210, 140, 0.22),
+        rgba(90, 175, 235, 0.24),
+        rgba(185, 120, 230, 0.24)
+    );
+}
+
+[data-theme="dark"] .song-title,
+[data-theme="dark"] .song-number-inline {
+    color: #eef3fa;
+}
+
+[data-theme="dark"] .song-footer {
+    border-top-color: #344054;
+}
+
+[data-theme="dark"] .song-count-label {
+    color: #a9b6c9;
+}
+
+[data-theme="dark"] .song-tag.is-current-event {
+    box-shadow: 0 0 0 1.5px #ffffff;
+}
+
+[data-theme="dark"] .song-comment-row {
+    background: rgba(17, 21, 28, 0.55);
+    color: #cbd5e1;
+}
+
+[data-theme="dark"] .setlist-separator {
+    background: #364154;
+    color: #e8edf5;
+}
+
+[data-theme="dark"] .setlist-mc {
+    color: #e8edf5;
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+[data-theme="dark"] .unit-watermark {
+    opacity: 0.26;
+}
+
+[data-theme="dark"] .song-history-item {
+    background: #161b24;
+    border-color: #2c3545;
+}
+
+[data-theme="dark"] .song-history-event-link {
+    color: #e8edf5;
+}
+
+[data-theme="dark"] .song-modal-total {
+    color: #b7c2d4;
+}
+
+[data-theme="dark"] .song-modal-total strong {
+    color: #5eead4;
+}
+
+[data-theme="dark"] .history-session-chip {
+    background: #232c3b;
+    border-color: #354759;
+    color: #5eead4;
+}
+
+[data-theme="dark"] .history-session-chip:hover {
+    background: var(--primary-color);
+    color: #11151c;
+}
+
+[data-theme="dark"] .tag-popup-content {
+    background: #1c222d;
+}
+
+[data-theme="dark"] .tag-popup-body {
+    color: #e2e8f0;
+}
+
+@media (max-width: 600px) {
+    .navbar-sub {
+        display: none;
+    }
+
+    .modal-header-actions {
+        gap: 4px;
+    }
+
+    .diff-toggle-btn,
+    .copy-link-btn,
+    .save-btn {
+        padding: 6px 10px;
+        font-size: 0.78em;
+    }
+}

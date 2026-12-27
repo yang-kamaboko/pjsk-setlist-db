@@ -96,10 +96,16 @@ export function openSongModal(songId) {
                           .map((s) => `<span class="singer-badge" style="background-color:${getColor(s)}">${escapeHtml(s)}</span>`)
                           .join("");
 
+                      const isPremiere = String(ev.eventId) === rec.firstEventId;
+                      const premiereChip = isPremiere
+                          ? `<span class="song-tag tag-premiere-inline"><i class="fas fa-star"></i> 初披露</span>`
+                          : "";
+
                       return `
-                          <div class="song-history-item">
+                          <div class="song-history-item${isPremiere ? " is-premiere-item" : ""}">
                               <div class="song-history-top">
                                   <span class="song-tag ${typeMeta.tagClass}">${escapeHtml(ev.shortTag)}</span>
+                                  ${premiereChip}
                                   <button type="button" class="song-history-event-link" data-jump-event="${escapeHtml(ev.eventId)}" data-jump-tab="${ev.sessions[0]?.subIndex || 0}">
                                       ${escapeHtml(ev.eventTitle)}
                                   </button>

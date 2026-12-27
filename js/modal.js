@@ -8,12 +8,15 @@ import {
     unitLogos,
     WHITE_LOGO_UNITS,
 } from "./config.js";
-import { getEventById, getSongRecord, store } from "./data.js";
+import { getEventById, getPremiereStatus, getSongRecord, store } from "./data.js";
 import { saveSetlistImage } from "./exportImage.js";
 
 let currentEventData = null;
 let currentSublists = [];
 let currentTabIndex = 0;
+let diffHighlightMode = false;
+let commonSongIds = null; // Set of songIds present in ALL non-empty sublists of currentEventData
+let eventHasSessionDiff = false;
 
 let callbacks = {
     onOpenSong: null,
@@ -21,6 +24,51 @@ let callbacks = {
     onTabChange: null,
     onClose: null,
 };
+
+function computeSessionDiffMeta(sublists) {
+    const nonEmpty = (sublists || []).filter((s) =>
+        (s.data || []).some((item) => item.type !== "break" && item.type !== "mc" && item.songId)
+    );
+    if (nonEmpty.length < 2) {
+        return { common: null, hasDiff: false };
+    }
+
+    const sets = nonEmpty.map(
+        (s) =>
+            new Set(
+                (s.data || [])
+                    .filter((item) => item.type !== "break" && item.type !== "mc" && item.songId)
+                    .map((item) => item.songId)
+            )
+    );
+
+    const common = new Set([...sets[0]].filter((sid) => sets.every((st) => st.has(sid))));
+    const union = new Set();
+    sets.forEach((st) => st.forEach((sid) => union.add(sid)));
+
+    return {
+        common,
+        hasDiff: union.size > common.size,
+    };
+}
+
+function syncDiffButtonUi() {
+    const btn = document.getElementById("diffToggleBtn");
+    const summaryBar = document.getElementById("diffSummaryBar");
+    if (!btn) return;
+
+    if (!eventHasSessionDiff) {
+        btn.classList.add("hidden");
+        btn.classList.remove("active");
+        btn.setAttribute("aria-pressed", "false");
+        if (summaryBar) summaryBar.classList.add("hidden");
+        return;
+    }
+
+    btn.classList.remove("hidden");
+    btn.classList.toggle("active", diffHighlightMode);
+    btn.setAttribute("aria-pressed", String(diffHighlightMode));
+}
 
 export function initEventModal(opts = {}) {
     callbacks = { ...callbacks, ...opts };
@@ -37,7 +85,22 @@ export function initEventModal(opts = {}) {
     const saveBtn = document.getElementById("saveSetlistBtn");
     if (saveBtn) {
         saveBtn.addEventListener("click", () => {
-            saveSetlistImage(currentEventData?.title || "setlist");
+            const activeSub = currentSublists?.[currentTabIndex];
+            saveSetlistImage(currentEventData?.title || "setlist", activeSub?.name || "");
+        });
+    }
+
+    const diffBtn = document.getElementById("diffToggleBtn");
+    if (diffBtn) {
+        diffBtn.addEventListener("click", () => {
+            if (!eventHasSessionDiff) return;
+            diffHighlightMode = !diffHighlightMode;
+            syncDiffButtonUi();
+            const listData =
+                currentSublists.length > 0
+                    ? currentSublists[currentTabIndex]?.data
+                    : currentEventData?.setlist;
+            renderSongs(listData);
         });
     }
 
@@ -62,7 +125,6 @@ export function initEventModal(opts = {}) {
     const songsContainer = document.getElementById("modalSongs");
     if (songsContainer) {
         songsContainer.addEventListener("click", (e) => {
-            // Clicking a history tag jumps directly to that event!
             const tagEl = e.target.closest(".song-tag[data-event-id]");
             if (tagEl) {
                 e.stopPropagation();
@@ -72,7 +134,6 @@ export function initEventModal(opts = {}) {
                 }
                 return;
             }
-            // Clicking a song row opens Song Detail Modal
             const row = e.target.closest(".song-row[data-song-id]");
             if (row) {
                 callbacks.onOpenSong?.(row.dataset.songId);
@@ -94,9 +155,14 @@ export function openEventModal(id, tabIndex = 0) {
     const event = getEventById(id);
     if (!event) return false;
 
+    const isSameEvent = currentEventData && String(currentEventData.id) === String(event.id);
     currentEventData = event;
     currentSublists = [];
     currentTabIndex = 0;
+
+    if (!isSameEvent) {
+        diffHighlightMode = false;
+    }
 
     const watermark = document.getElementById("modalWatermark");
     if (watermark) {
@@ -117,7 +183,13 @@ export function openEventModal(id, tabIndex = 0) {
 
     if (event.sublists && event.sublists.length > 0) {
         currentSublists = event.sublists;
+        const diffMeta = computeSessionDiffMeta(currentSublists);
+        commonSongIds = diffMeta.common;
+        eventHasSessionDiff = diffMeta.hasDiff;
+        if (!eventHasSessionDiff) diffHighlightMode = false;
+
         toggleContainer.classList.remove("hidden");
+        syncDiffButtonUi();
 
         const safeIdx = Math.max(0, Math.min(Number(tabIndex) || 0, currentSublists.length - 1));
         currentSublists.forEach((sub, index) => {
@@ -131,6 +203,10 @@ export function openEventModal(id, tabIndex = 0) {
 
         switchEventTab(safeIdx, false);
     } else {
+        commonSongIds = null;
+        eventHasSessionDiff = false;
+        diffHighlightMode = false;
+        syncDiffButtonUi();
         toggleContainer.classList.add("hidden");
         renderSongs(event.setlist);
     }
@@ -208,20 +284,48 @@ function renderPerformers(rawPerformers) {
 
 function renderSongs(rawSetlist) {
     const songsContainer = document.getElementById("modalSongs");
+    const summaryBar = document.getElementById("diffSummaryBar");
     songsContainer.innerHTML = "";
 
     const listData = rawSetlist || [];
     if (listData.length === 0) {
+        if (summaryBar) summaryBar.classList.add("hidden");
         songsContainer.innerHTML = "<div class='empty-state'>No Data / データなし</div>";
         return;
     }
 
     let songCounter = 0;
+    let diffCount = 0;
+    let commonCount = 0;
+
     const processed = listData.map((item) => {
         if (item.type === "break" || item.type === "mc") return item;
         songCounter++;
-        return { ...item, _displayIndex: songCounter };
+        const isDiff = Boolean(
+            diffHighlightMode && commonSongIds && item.songId && !commonSongIds.has(item.songId)
+        );
+        const isCommon = Boolean(
+            diffHighlightMode && commonSongIds && item.songId && commonSongIds.has(item.songId)
+        );
+        if (isDiff) diffCount++;
+        if (isCommon) commonCount++;
+        return { ...item, _displayIndex: songCounter, _isDiff: isDiff, _isCommon: isCommon };
     });
+
+    if (summaryBar) {
+        if (diffHighlightMode && eventHasSessionDiff) {
+            const activeName = currentSublists[currentTabIndex]?.name || "この公演";
+            summaryBar.innerHTML = `
+                <i class="fas fa-code-branch"></i>
+                <span><strong>${escapeHtml(activeName)}</strong> の差分表示中：</span>
+                <span class="diff-summary-chip is-diff">回替わり ${diffCount}曲</span>
+                <span class="diff-summary-chip is-common">全公演共通 ${commonCount}曲</span>
+            `;
+            summaryBar.classList.remove("hidden");
+        } else {
+            summaryBar.classList.add("hidden");
+        }
+    }
 
     const splitIndex = Math.ceil(processed.length / 2);
     const leftSongs = processed.slice(0, splitIndex);
@@ -258,9 +362,19 @@ function renderSongs(rawSetlist) {
                 const songRec = getSongRecord(songId);
 
                 const displaySingers = item.singers || songInfo.singers || [];
-                // Fixed bug: actually use displayCover (supports per-event cover override)
                 const displayCover = item.cover || songInfo.cover || SAFE_PLACEHOLDER;
                 const displayTitle = item.title || songInfo.title;
+
+                // Auto-premiere badge (top-left of cover)
+                let premiereHtml = "";
+                const premiere = getPremiereStatus(songId, currentEventData);
+                if (premiere) {
+                    const pClass =
+                        premiere.kind === "overall"
+                            ? "badge-premiere-overall"
+                            : `badge-premiere-type-${premiere.eventType}`;
+                    premiereHtml = `<div class="badge-top-left ${pClass}">${escapeHtml(premiere.label)}</div>`;
+                }
 
                 const liveHtml = item.liveVocals
                     ? `<div class="badge-horizontal badge-live-red">生歌唱</div>`
@@ -279,7 +393,6 @@ function renderSongs(rawSetlist) {
                     })
                     .join("");
 
-                // Single Source of Truth: dynamically derived performance history & count!
                 const dynamicTags = songRec ? songRec.tags : [];
                 const songCount = songRec ? songRec.totalCount : 0;
 
@@ -298,33 +411,41 @@ function renderSongs(rawSetlist) {
                 const targetUnit = resolveSongUnit(item, songInfo, displaySingers);
                 let watermarkHtml = "";
                 let rowStyle = "";
-                let rowClass = "";
+                let rowClasses = ["song-row"];
 
                 if (targetUnit && unitLogos[targetUnit]) {
                     const extraClass = WHITE_LOGO_UNITS.includes(targetUnit) ? "invert-white" : "";
                     watermarkHtml = `<img src="${unitLogos[targetUnit]}" class="unit-watermark ${extraClass}" alt="">`;
                     rowStyle = `background-color:${hexToRgba(getColor(targetUnit), 0.15)};`;
                 } else {
-                    rowClass = "rainbow-bg";
+                    rowClasses.push("rainbow-bg");
                 }
+
+                if (item._isDiff) rowClasses.push("is-session-diff");
+                if (item._isCommon) rowClasses.push("is-session-common");
+
+                const diffBadgeHtml = item._isDiff
+                    ? `<span class="diff-inline-pill">回替わり</span>`
+                    : "";
 
                 const commentHtml = item.comment
                     ? `<div class="song-comment-row">${escapeHtml(item.comment)}</div>`
                     : "";
 
                 return `
-                    <div class="song-row ${rowClass}" style="${rowStyle}" data-song-id="${escapeHtml(songId)}" title="クリックで楽曲の歌唱履歴を表示">
+                    <div class="${rowClasses.join(" ")}" style="${rowStyle}" data-song-id="${escapeHtml(songId)}" title="クリックで楽曲の歌唱履歴を表示">
                         ${watermarkHtml}
                         <div class="song-body">
                             <div class="song-left-col">
                                 <img src="${escapeHtml(displayCover)}" class="song-cover-img" alt="cover" loading="lazy">
+                                ${premiereHtml}
                                 ${liveHtml}
                                 ${shortHtml}
                                 ${medleyHtml}
                             </div>
                             <div class="song-info">
                                 <div class="song-title">
-                                    <span class="song-number-inline">#${globalIndex}</span>${escapeHtml(displayTitle)}
+                                    <span class="song-number-inline">#${globalIndex}</span>${escapeHtml(displayTitle)}${diffBadgeHtml}
                                 </div>
                                 <div class="singer-tags">${singersHtml}</div>
                             </div>

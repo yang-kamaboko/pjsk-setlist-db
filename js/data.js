@@ -73,6 +73,8 @@ function buildSongHistoryIndex() {
                 historyTypes: new Set(),
                 detailedHistory: {},
                 allSingers: new Set(info.singers || []),
+                firstEventId: null,
+                firstEventByType: {},
                 totalCount: 0,
             });
         }
@@ -121,6 +123,12 @@ function buildSongHistoryIndex() {
 
         perEventSongs.forEach((sessionAppearances, sid) => {
             const rec = ensureRecord(sid);
+            if (rec.firstEventId === null) {
+                rec.firstEventId = String(event.id);
+            }
+            if (!rec.firstEventByType[eType]) {
+                rec.firstEventByType[eType] = String(event.id);
+            }
             rec.historyTypes.add(eType);
             rec.events.push({
                 eventId: event.id,
@@ -141,6 +149,28 @@ function buildSongHistoryIndex() {
     });
 
     store.songHistoryMap = map;
+}
+
+export function getPremiereStatus(songId, event) {
+    if (!event || !songId) return null;
+    const rec = store.songHistoryMap.get(songId);
+    if (!rec) return null;
+    const eid = String(event.id);
+    const eType = event._eventType || String(event.eventType || "");
+
+    if (rec.firstEventId === eid) {
+        return { kind: "overall", label: "初披露", eventType: eType };
+    }
+    if (rec.firstEventByType[eType] === eid) {
+        const seriesLabels = {
+            "1": "セカライ初",
+            "2": "感謝祭初",
+            "3": "交響初",
+            "4": "コネライ初",
+        };
+        return { kind: "series", label: seriesLabels[eType] || "初", eventType: eType };
+    }
+    return null;
 }
 
 export function getSongRecord(songId) {

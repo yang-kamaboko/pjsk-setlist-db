@@ -20,12 +20,28 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
 
     <link rel="stylesheet" href="styles.css">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem("pjsk_theme");
+                var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+                if (saved === "dark" || (!saved && prefersDark)) {
+                    document.documentElement.dataset.theme = "dark";
+                }
+            } catch (e) {}
+        })();
+    </script>
 </head>
 <body>
 
     <nav class="navbar">
         <div class="navbar-brand">Project Sekai Setlist Archive</div>
-        <div class="navbar-sub">Unofficial Setlist Database</div>
+        <div class="navbar-right">
+            <div class="navbar-sub">Unofficial Setlist Database</div>
+            <button type="button" id="themeToggleBtn" class="theme-toggle-btn" aria-label="ダークモード切替" title="テーマ切替">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
     </nav>
 
     <header class="intro-section">
@@ -138,6 +154,9 @@
                 <div class="setlist-title">Setlist</div>
                 <div id="sessionToggles" class="session-switch-group"></div>
                 <div class="modal-header-actions">
+                    <button type="button" id="diffToggleBtn" class="diff-toggle-btn hidden" aria-pressed="false" title="他公演との差分（回替わり曲）を強調表示">
+                        <i class="fas fa-code-branch"></i> 差分
+                    </button>
                     <button type="button" id="copyEventLinkBtn" class="copy-link-btn" title="この公演のURLをコピー">
                         <i class="fas fa-link"></i> リンク
                     </button>
@@ -147,6 +166,7 @@
                 </div>
             </div>
 
+            <div id="diffSummaryBar" class="diff-summary-bar hidden"></div>
             <div id="modalSongs"></div>
 
             <div class="modal-bottom-actions">
