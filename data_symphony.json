@@ -7,7 +7,7 @@
       "eventType": "3",
       "date": "2021.10.16",
       "location": "パシフィコ横浜 国立ホール",
-      "image": "./assets/event_logo/sym2021.png",
+      "image": "./assets/event_logo/sym2021.webp",
       "performers": [
         "東京フィルハーモニー交響楽団・セカイシンフォニースペシャルバンド",
         "廣瀬大介",
@@ -234,7 +234,7 @@
       "eventType": "3",
       "date": "2022.6.11",
       "location": "パシフィコ横浜 国立大ホール",
-      "image": "./assets/event_logo/sym2022.png",
+      "image": "./assets/event_logo/sym2022.webp",
       "performers": [
         "東京フィルハーモニー交響楽団・セカイシンフォニースペシャルバンド",
         "楠木ともり",
@@ -535,7 +535,7 @@
       "eventType": "3",
       "date": "2023.6.10",
       "location": "パシフィコ横浜 国立大ホール",
-      "image": "./assets/event_logo/sym2023.png",
+      "image": "./assets/event_logo/sym2023.webp",
       "performers": [
         "東京フィルハーモニー交響楽団・セカイシンフォニースペシャルバンド",
         "野口瑠璃子",
@@ -804,7 +804,7 @@
       "eventType": "3",
       "date": "2024.6.8 & 2024.7.20",
       "location": "パシフィコ横浜 国立大ホール & グランキューブ大阪",
-      "image": "./assets/event_logo/sym2024.png",
+      "image": "./assets/event_logo/sym2024.webp",
       "performers": [
         "東京フィルハーモニー交響楽団・セカイシンフォニースペシャルバンド",
         "秋奈",
@@ -1411,7 +1411,7 @@
       "eventType": "3",
       "date": "2025.6.15 & 2025.11.30",
       "location": "パシフィコ横浜 国立大ホール & グランキューブ大阪",
-      "image": "./assets/event_logo/sym2025.png",
+      "image": "./assets/event_logo/sym2025.webp",
       "performers": [
         "東京フィルハーモニー交響楽団・セカイシンフォニースペシャルバンド",
         "小倉唯",
@@ -2014,7 +2014,7 @@
       "eventType": "3",
       "date": "2026.6.7 & 2026.6.13",
       "location": "グランキューブ大阪 & パシフィコ横浜 国立大ホール",
-      "image": "./assets/event_logo/sym2026.png",
+      "image": "./assets/event_logo/sym2026.webp",
       "performers": [
         "東京フィルハーモニー交響楽団・セカイシンフォニースペシャルバンド",
         "礒部花凜",

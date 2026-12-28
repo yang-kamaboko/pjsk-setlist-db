@@ -175,13 +175,13 @@ export function renderRanking() {
                     <img src="${escapeHtml(rec.cover)}" class="rank-cover" alt="" loading="lazy">
                     <div class="rank-song-info">
                         <div class="rank-song-title">${escapeHtml(rec.title)}</div>
+                        <span class="rank-count-mobile">${count}回</span>
                     </div>
                     <div class="rank-count-box mobile-hidden">
                         <span class="rank-count-num">${count}回</span>
                     </div>
                     <div class="rank-tags mobile-hidden">${tagsHtml}</div>
                     <div class="rank-meta-mobile">
-                        <div><span class="rank-count-mobile">${count}回</span></div>
                         <div class="rank-tags-mobile">${tagsHtml}</div>
                     </div>
                 </div>`;

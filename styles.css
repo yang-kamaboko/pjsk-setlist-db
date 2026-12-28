@@ -470,6 +470,19 @@ body.modal-open {
     z-index: 1;
 }
 
+.event-card.is-logo-card {
+    background: linear-gradient(160deg, #e5e9f0 0%, #cfd6e1 100%);
+}
+
+.event-card.is-logo-card .event-card-img {
+    object-fit: contain;
+    padding: 8px 16px 46px;
+}
+
+.event-card.is-logo-card::before {
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 44%, rgba(0, 0, 0, 0.72) 100%);
+}
+
 .card-content {
     position: relative;
     z-index: 2;
@@ -704,9 +717,9 @@ body.modal-open {
     padding: 7px 14px;
     margin-bottom: 8px;
     display: grid;
-    grid-template-columns: 46px 46px 1fr 78px 295px;
+    grid-template-columns: 46px 46px minmax(0, 1fr) 72px 328px;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
     cursor: pointer;
     transition: transform 0.18s, box-shadow 0.18s;
@@ -754,6 +767,10 @@ body.modal-open {
     white-space: nowrap;
 }
 
+.rank-count-mobile {
+    display: none;
+}
+
 .rank-count-box {
     text-align: center;
     background: #eef8f9;
@@ -773,7 +790,7 @@ body.modal-open {
 
 .rank-tags {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 4px;
     justify-content: flex-end;
     align-items: center;
@@ -786,8 +803,9 @@ body.modal-open {
 .rank-tag {
     position: relative;
     font-size: 0.65em;
-    padding: 2px 8px;
+    padding: 2px 7px;
     border-radius: 6px;
+    border: 1px solid transparent;
     color: white;
     white-space: nowrap;
     cursor: help;
@@ -1736,9 +1754,9 @@ body.modal-open {
     }
 
     .ranking-row {
-        grid-template-columns: 30px 48px minmax(0, 1fr);
+        grid-template-columns: 30px 46px minmax(0, 1fr);
         grid-template-rows: auto auto;
-        gap: 4px 10px;
+        gap: 5px 10px;
         padding: 10px;
     }
 
@@ -1751,48 +1769,61 @@ body.modal-open {
     .rank-cover {
         grid-column: 2;
         grid-row: 1 / 3;
-        width: 48px;
-        height: 48px;
+        width: 46px;
+        height: 46px;
     }
 
     .rank-song-info {
         grid-column: 3;
         grid-row: 1;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .rank-song-title {
+        flex: 1;
         min-width: 0;
     }
 
     .rank-meta-mobile {
         grid-column: 3;
         grid-row: 2;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 6px;
+        display: block;
         min-width: 0;
     }
 
     .rank-count-mobile {
-        font-size: 0.75em;
+        display: inline-block;
+        font-size: 0.74em;
         background: #e0f7fa;
         color: #0097a7;
-        padding: 2px 6px;
-        border-radius: 4px;
+        padding: 2px 7px;
+        border-radius: 5px;
         font-weight: 700;
         white-space: nowrap;
         flex-shrink: 0;
+        line-height: 1.3;
     }
 
     .rank-tags-mobile {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: flex-end;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
         gap: 3px;
+        width: 100%;
         min-width: 0;
     }
 
     .rank-tags-mobile .rank-tag {
         font-size: 0.62em;
-        padding: 2px 5px;
+        padding: 2px 2px;
+        text-align: center;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        line-height: 1.35;
     }
 
     .setlist-header {
@@ -2228,6 +2259,10 @@ body.modal-open {
 
 [data-theme="dark"] .event-card {
     background-color: #232b38;
+}
+
+[data-theme="dark"] .event-card.is-logo-card {
+    background: radial-gradient(ellipse at 50% 38%, #2e394b 0%, #1d2430 100%);
 }
 
 [data-theme="dark"] .ranking-filters,

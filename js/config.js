@@ -84,11 +84,11 @@ export const unitLogos = {
 };
 
 export const EVENT_TYPES = {
-    "1": { id: "1", name: "セカライ", shortName: "セカライ", bannerText: "セカライ", bannerClass: "banner-sekalai", tagClass: "tag-sekalai" },
-    "2": { id: "2", name: "感謝祭", shortName: "感謝祭", bannerText: "感謝祭", bannerClass: "banner-kanshasai", tagClass: "tag-kanshasai" },
-    "3": { id: "3", name: "シンフォニー", shortName: "シンフォ", bannerText: "シンフォ", bannerClass: "banner-symphony", tagClass: "tag-symphony" },
-    "4": { id: "4", name: "コネライ", shortName: "コネライ", bannerText: "コネライ", bannerClass: "banner-connect", tagClass: "tag-connect" },
-    "5": { id: "5", name: "ファンミーティング", shortName: "ファンミ", bannerText: "ファンミ", bannerClass: "banner-fanmeeting", tagClass: "tag-fanmeeting" },
+    "1": { id: "1", name: "セカライ", shortName: "セカライ", bannerText: "セカライ", bannerClass: "banner-sekalai", tagClass: "tag-sekalai", isLogoCard: true },
+    "2": { id: "2", name: "感謝祭", shortName: "感謝祭", bannerText: "感謝祭", bannerClass: "banner-kanshasai", tagClass: "tag-kanshasai", isLogoCard: true },
+    "3": { id: "3", name: "シンフォニー", shortName: "シンフォ", bannerText: "シンフォ", bannerClass: "banner-symphony", tagClass: "tag-symphony", isLogoCard: true },
+    "4": { id: "4", name: "コネライ", shortName: "コネライ", bannerText: "コネライ", bannerClass: "banner-connect", tagClass: "tag-connect", isLogoCard: false },
+    "5": { id: "5", name: "ファンミーティング", shortName: "ファンミ", bannerText: "ファンミ", bannerClass: "banner-fanmeeting", tagClass: "tag-fanmeeting", isLogoCard: false },
 };
 
 export const UNIT_FILTER_OPTIONS = [

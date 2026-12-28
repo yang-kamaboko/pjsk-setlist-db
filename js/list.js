@@ -62,6 +62,9 @@ export function renderList(typeFilter) {
         ? `<div class="card-banner ${typeMeta.bannerClass}">${typeMeta.bannerText}</div>`
         : "";
 
+    const isLogoCard = Boolean(typeMeta?.isLogoCard);
+    const cardClass = isLogoCard ? "event-card is-logo-card" : "event-card";
+
     container.innerHTML = filtered
         .map((event, idx) => {
             const delay = Math.min(idx * 30, 300);
@@ -69,7 +72,7 @@ export function renderList(typeFilter) {
                 ? `<img src="${escapeHtml(event.image)}" class="event-card-img" alt="${escapeHtml(event.title)}" loading="lazy" decoding="async">`
                 : "";
             return `
-                <article class="event-card" data-event-id="${escapeHtml(event.id)}" style="animation-delay:${delay}ms" tabindex="0" role="button">
+                <article class="${cardClass}" data-event-id="${escapeHtml(event.id)}" style="animation-delay:${delay}ms" tabindex="0" role="button">
                     ${imgHtml}
                     ${bannerHtml}
                     <div class="card-content">
